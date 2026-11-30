@@ -1,25 +1,12 @@
-CALI — HOME CALISTHENICS V8
+CALI V9 — HOME CALISTHENICS
 
-Pachet PWA pentru iPhone.
+Actualizare V9: adăugată secțiunea Administrare date în fila PROGRES.
 
-Fișiere necesare pentru publicare în aceeași locație:
-- index.html
-- manifest.webmanifest
-- sw.js
-- icon-192.png
-- icon-512.png
+1. RESET ZIUA SELECTATĂ: șterge marcajele seriilor, nota și observațiile zilei selectate.
+2. RESET PROGRAM 14 ZILE: șterge progresul și istoricul tuturor celor 14 antrenamente și revine la Ziua 1.
+3. RESET ISTORIC ȘI STATISTICI: șterge istoricul/mediile, păstrând marcajele seriilor și observațiile.
 
-Funcții incluse:
-- Program cu 14 antrenamente Full Body distincte.
-- Marcarea fiecărei serii ca terminată (verde) sau nefinalizată (roșu).
-- Notă automată: serii terminate / serii planificate × 10.
-- Salvarea progresului, notelor și istoricului în localStorage.
-- Timer automat după marcarea unei serii, cu opțiuni 30/45/60 secunde.
-- Semnal audio la pornirea și terminarea pauzei (necesită interacțiune inițială cu pagina și volum activ).
-- Protocol de recuperare după fiecare antrenament și secțiune separată de recuperare.
-- Design negru-galben și pictogramă CALI.
+Fiecare comandă solicită confirmare.
 
-Actualizare GitHub Pages:
-Înlocuiește fișierele vechi cu cele din arhivă, păstrând aceleași nume. După publicare, închide complet aplicația PWA și redeschide-o. Dacă iPhone-ul păstrează versiunea veche, elimină aplicația de pe ecranul principal și adaug-o din nou din Safari.
-
-Notă: datele sunt salvate local în browserul/dispozitivul pe care rulează aplicația. Nu se sincronizează automat între dispozitive.
+Fișierele trebuie încărcate în rădăcina repository-ului GitHub Pages, înlocuind versiunile existente: index.html, manifest.webmanifest, sw.js, icon-192.png și icon-512.png.
+Deschide apoi site-ul în Safari și adaugă-l pe ecranul principal.
