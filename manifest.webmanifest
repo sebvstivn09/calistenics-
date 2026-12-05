@@ -1,9 +1,9 @@
 {
-  "name": "CALI V10 — Home Strength & Calisthenics",
-  "short_name": "CALI V10",
+  "name": "CALI V11 — Home Strength & Calisthenics",
+  "short_name": "CALI V11",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#090b0f",
   "theme_color": "#090b0f",
-  "description": "Program personal de forță, hipertrofie și calisthenics."
+  "description": "Program personal de forță, hipertrofie, calisthenics și dezvoltare abdominală."
 }

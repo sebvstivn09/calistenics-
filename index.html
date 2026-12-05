@@ -8,7 +8,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="./icon-192.png">
-<title>CALI V10 — Home Strength & Calisthenics</title>
+<title>CALI V11 — Home Strength & Calisthenics</title>
 <style>
 :root{--bg:#090b0f;--panel:#121720;--panel2:#19212c;--line:#293443;--text:#f3f6fa;--muted:#9aa8b8;--accent:#d7ff3f;--accent2:#a9d322;--good:#39c782;--bad:#ff6b70;--blue:#70b7ff;--radius:18px}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -116,7 +116,7 @@ p{margin:7px 0}
 </head>
 <body>
 <header class="header"><div class="headerin">
- <div class="brandline"><div class="brand"><img class="logo" src="./icon-192.png" alt="CALI"><div><div class="brandname">CALI <span style="color:var(--accent)">V10</span></div><div class="brandtag">HOME STRENGTH • CALISTHENICS</div></div></div><span class="topchip">14 WORKOUTS · 4/WEEK</span></div>
+ <div class="brandline"><div class="brand"><img class="logo" src="./icon-192.png" alt="CALI"><div><div class="brandname">CALI <span style="color:var(--accent)">V11</span></div><div class="brandtag">HOME STRENGTH • CALISTHENICS</div></div></div><span class="topchip">14 WORKOUTS · 4/WEEK</span></div>
  <nav class="nav" id="topNav">
   <button class="active" data-tab="program">PROGRAM</button><button data-tab="progress">PROGRES</button><button data-tab="recovery">RECUPERARE</button><button data-tab="profile">PROFIL</button>
  </nav>
@@ -197,9 +197,9 @@ p{margin:7px 0}
   <div id="measureHistory" style="margin-top:8px"></div>
   <div class="note" style="margin-top:10px">Semnale compatibile cu recompoziția: talie stabilă sau în scădere, greutate relativ stabilă și progres la exerciții. Acestea sunt indicii, nu dovada directă a kilogramelor de masă musculară câștigate.</div>
  </section>
- <section class="panel"><h2>Backup și date</h2><p class="muted">Exportă datele CALI V10 pentru a le păstra. Datele V9 existente rămân în memoria locală și nu sunt șterse de actualizare.</p>
+ <section class="panel"><h2>Backup și date</h2><p class="muted">Exportă datele CALI V11 pentru a le păstra. Datele V10 și V9 existente sunt păstrate la actualizare.</p>
  <button class="btn full" id="exportData">EXPORTĂ BACKUP JSON</button>
- <button class="btn danger full" id="resetV10">RESET PROGRES V10</button>
+ <button class="btn danger full" id="resetV11">RESET PROGRES V10/V11</button>
  <p class="small" id="legacyInfo"></p></section>
 </section>
 
@@ -235,7 +235,7 @@ p{margin:7px 0}
  </div></section>
  <section class="panel"><h2>Test inițial de flotări</h2><p class="muted">Maximul actual nu a fost completat. Nu îl vom inventa. Poți introduce ulterior un test strict, o singură serie, oprită când forma se degradează.</p><div class="field"><label for="pushMax">Flotări stricte consecutive</label><input id="pushMax" type="number" min="0" max="150" placeholder="Completează după test"></div><button class="btn primary full" id="savePushMax">SALVEAZĂ TESTUL</button><div class="small" id="pushMsg"></div></section>
 </section>
-<div class="footer">CALI V10 · HOME STRENGTH & CALISTHENICS · OFFLINE FIRST</div>
+<div class="footer">CALI V11 · HOME STRENGTH & CALISTHENICS · OFFLINE FIRST</div>
 </main></div>
 <div class="bottomnav" id="bottomNav">
  <button class="active" data-tab="program"><b>⌂</b>PROGRAM</button><button data-tab="progress"><b>↗</b>PROGRES</button><button data-tab="recovery"><b>⌁</b>RECUPERARE</button><button data-tab="profile"><b>◉</b>PROFIL</button>
@@ -255,7 +255,7 @@ const A=[
  E('Bulgarian split squat cu gantere','Cvadricepși · fesieri',3,'8–12 / picior',120,'Piciorul din spate pe suport stabil, gantere în mâini. Coboară vertical și controlat.','Folosește amplitudine tolerată și genunchiul urmărește direcția vârfului.','Split squat fără gantere și cu sprijin pentru echilibru.','Tempo 3 sec. la coborâre sau 1½ repetări.',['cvadricepși','fesieri'],'dumbbell'),
  E('Îndreptări românești cu gantere','Femurali · fesieri',3,'10–15',120,'Împinge șoldurile înapoi, genunchi ușor flexați, ganterele aproape de coapse.','Oprește coborârea când simți întinderea femuralilor fără să rotunjești spatele.','Hip hinge fără greutate.','Unilateral asistat sau coborâre 4 sec.',['femurali','fesieri'],'dumbbell'),
  E('Ring face pull','Deltoid posterior · spate superior',2,'12–15',60,'Înclină corpul ușor pe spate și trage inelele spre frunte, coatele deschise.','Mișcare controlată, fără arcuirea lombară.','Band pull-apart ținut în mâini.','Unghi mai orizontal sau pauză la final.',['umeri','spate']),
- E('Ab wheel din genunchi','Core',2,'6–10',75,'Rulează înainte doar cât poți păstra bazinul în retroversie și lombarul controlat.','Expiră la revenire; nu lăsa abdomenul să cadă.','Plank pe antebrațe sau rollout cu amplitudine scurtă.','Crește gradual amplitudinea, nu viteza.',['core'])
+ E('Ab wheel din genunchi','Abdomen · anti-extensie',3,'6–10',75,'Rulează înainte doar cât poți păstra bazinul în retroversie și lombarul controlat.','Expiră la revenire; nu lăsa abdomenul să cadă.','Plank pe antebrațe sau rollout cu amplitudine scurtă.','Crește gradual amplitudinea, nu viteza.',['core'])
 ];
 const B=[
  E('Chin-up','Spate · biceps',3,'4–6',120,'Priză supinată, palmele spre tine. Trage fără impuls și coboară complet controlat.','Cu maximul actual de 10 tracțiuni, păstrează seturile submaximale; nu testa eșecul.','Chin-up cu sprijin ușor al picioarelor.','Pauză de 1 sec. sus sau coborâre lentă.',['spate','biceps']),
@@ -263,7 +263,8 @@ const B=[
  E('Goblet squat cu tempo','Cvadricepși · fesieri',3,'10–15',90,'Ține o ganteră la piept. Coboară în 3 secunde și păstrează trunchiul stabil.','Cu 10 kg, folosește amplitudine completă și control; nu transforma seria în cardio.','Genuflexiune fără greutate.','Pauză 2 sec. jos sau variantă 1½ rep.',['cvadricepși','fesieri'],'dumbbell'),
  E('Ring hamstring curl','Femurali · fesieri',3,'8–12',90,'Culcat pe spate, călcâiele în inele. Ridică bazinul și flexează genunchii fără să pierzi poziția.','Începe cu amplitudine scurtă dacă nu poți păstra bazinul ridicat.','Glute bridge cu călcâiele pe sol.','Extensie mai lungă a genunchilor sau pauză la flexie.',['femurali','fesieri']),
  E('Ridicări laterale cu gantere','Deltoid lateral',2,'12–20',60,'Ridică brațele în plan scapular până aproape de nivelul umerilor.','Greutăți mici, fără balans și fără ridicarea umerilor.','Ridicări fără greutate, cu amplitudine controlată.','Tempo 3 sec. la coborâre.',['umeri'],'dumbbell'),
- E('Ridicări pe vârfuri pe un picior','Gambe',3,'12–20 / picior',60,'Sprijin ușor cu o mână, urcă maxim pe vârf și coboară lent.','Pauză 1–2 sec. sus și amplitudine controlată.','Ridicări pe ambele picioare.','Ține o ganteră de 10 kg.',['gambe'],'dumbbell')
+ E('Ridicări pe vârfuri pe un picior','Gambe',3,'12–20 / picior',60,'Sprijin ușor cu o mână, urcă maxim pe vârf și coboară lent.','Pauză 1–2 sec. sus și amplitudine controlată.','Ridicări pe ambele picioare.','Ține o ganteră de 10 kg.',['gambe'],'dumbbell'),
+ E('Reverse crunch','Abdomen · flexie bazin',3,'12–15',60,'Culcat pe spate, genunchii îndoiți. Rulează bazinul de pe sol și apropie genunchii de coaste, fără balans.','Ridică bazinul controlat; nu transforma mișcarea într-un balans al picioarelor.','Ridicări de genunchi culcat, cu amplitudine scurtă.','Încetinește coborârea la 3 secunde și menține 1 sec. sus.',['core'])
 ];
 const C=[
  E('Ring row','Spate · biceps',3,'8–12',90,'Corpul rigid, trage sternul spre inele și coboară până la extensia controlată a brațelor.','Ajustează unghiul corpului pentru a păstra 1–3 RIR.','Mai vertical, cu genunchii îndoiți.','Picioare mai avansate sau pauză 1 sec. sus.',['spate','biceps']),
@@ -271,7 +272,7 @@ const C=[
  E('Reverse lunge cu gantere','Cvadricepși · fesieri',3,'8–12 / picior',90,'Pas înapoi, coboară vertical și împinge prin piciorul din față.','Bazinul rămâne drept; folosește sprijin dacă echilibrul limitează efortul.','Fandare fără greutăți.','Pauză 1 sec. jos sau tempo 3 sec.',['cvadricepși','fesieri'],'dumbbell'),
  E('Ramat unilateral cu gantera','Spate',3,'10–15 / braț',75,'Sprijină mâna liberă pe un suport stabil. Trage cotul spre șold, fără rotația trunchiului.','Nu smuci gantera; păstrează trunchiul fix.','Ring row mai vertical.','Pauză 2 sec. sus și coborâre lentă.',['spate'],'dumbbell'),
  E('Flexii biceps cu gantere','Biceps',2,'10–15',60,'Coatele lângă trunchi, supinează palma și coboară complet controlat.','Nu balansa trunchiul.','Flexii cu bandă ținută sub tălpi.','Coborâre 3 sec.',['biceps'],'dumbbell'),
- E('Hanging knee raise','Abdomen',2,'8–12',60,'Ridică genunchii fără balans și rulează ușor bazinul spre coaste.','Dacă apare balans, începe cu ridicări de genunchi din sprijin.','Reverse crunch pe sol.','Pauză 1 sec. sus sau ridicare cu picioarele mai întinse.',['core'])
+ E('Hanging knee raise','Abdomen · flexie controlată',3,'8–12',60,'Ridică genunchii fără balans și rulează ușor bazinul spre coaste.','Dacă apare balans, începe cu ridicări de genunchi din sprijin.','Reverse crunch pe sol.','Pauză 1 sec. sus sau ridicare cu picioarele mai întinse.',['core'])
 ];
 const D=[
  E('Tracțiuni priză neutră','Spate · biceps',2,'5–8',120,'Folosește mânerele paralele ale barei, dacă sunt disponibile. Trage controlat.','Nu forța repetările; păstrează 1–3 RIR.','Ring row cu unghi dificil.','Pauză 1 sec. sus.',['spate','biceps']),
@@ -280,7 +281,8 @@ const D=[
  E('Glute bridge cu ganteră','Fesieri · femurali',3,'12–15',75,'Ganteră pe bazin, ridică șoldurile și contractă fesierii fără hiperextensie lombară.','Pauză 2 sec. sus.','Glute bridge fără greutate.','Unilateral, dacă bazinul rămâne stabil.',['fesieri','femurali'],'dumbbell'),
  E('Band pull-apart','Deltoid posterior · spate superior',2,'15–20',60,'Ține banda în mâini la nivelul pieptului și depărtează palmele. Nu o ancora.','Umerii jos, coastele controlate.','Mișcare fără bandă, amplitudine mai mică.','Bandă mai tensionată sau pauză 2 sec.',['umeri','spate'],'band'),
  E('Dumbbell floor press','Piept · triceps',2,'10–15',75,'Culcat pe podea, coboară până când brațele ating ușor solul și împinge controlat.','Încheieturile deasupra coatelor; nu arcui lombarul.','Flotări la paralele.','Tempo 3 sec. la coborâre.',['piept','triceps'],'dumbbell'),
- E('Ridicări pe vârfuri cu gantere','Gambe',2,'12–20',60,'Ține ganterele pe lângă corp. Urcă pe vârfuri, menține 1–2 secunde și coboară controlat.','Folosește amplitudine completă și nu ricoșa din partea de jos.','Ridicări pe vârfuri fără greutate.','Execută unilateral, cu sprijin pentru echilibru.',['gambe'],'dumbbell')
+ E('Ridicări pe vârfuri cu gantere','Gambe',2,'12–20',60,'Ține ganterele pe lângă corp. Urcă pe vârfuri, menține 1–2 secunde și coboară controlat.','Folosește amplitudine completă și nu ricoșa din partea de jos.','Ridicări pe vârfuri fără greutate.','Execută unilateral, cu sprijin pentru echilibru.',['gambe'],'dumbbell'),
+ E('Crunch cu ganteră','Abdomen · flexie trunchi',3,'10–15',60,'Culcat pe spate, genunchii îndoiți. Ține o ganteră ușoară lipită de piept și ridică omoplații prin apropierea coastelor de bazin.','Începe cu o greutate care permite mișcare controlată; nu trage de cap și nu forța gâtul.','Crunch fără greutate, cu brațele încrucișate pe piept.','Crește gradual greutatea sau adaugă o pauză de 1 sec. sus.',['core'],'dumbbell')
 ];
 const templates=[A,B,C,D];
 const warmups=[
@@ -383,8 +385,8 @@ $('savePushMax').onclick=()=>{const v=$('pushMax').value;if(v===''||Number(v)<1)
 function saveMeasure(){const x={date:new Date().toISOString(),weight:Number($('measureWeight').value)||null,waist:Number($('measureWaist').value)||null,arm:Number($('measureArm').value)||null,chest:Number($('measureChest').value)||null};if(!x.weight&&!x.waist&&!x.arm&&!x.chest)return;let a=read(DB.measure,[]);a.push(x);write(DB.measure,a);$('measureWeight').value='';$('measureWaist').value='';$('measureArm').value='';$('measureChest').value='';renderMeasurements()}
 $('saveMeasure').onclick=saveMeasure;
 function renderMeasurements(){const a=read(DB.measure,[]).slice().reverse();$('measureHistory').innerHTML=a.map(x=>`<div class="historyrow"><span>${new Date(x.date).toLocaleDateString('ro-RO')} · ${x.weight?x.weight+' kg':''} ${x.waist?'· talie '+x.waist+' cm':''}</span><b>${x.arm?'braț '+x.arm+' cm':''} ${x.chest?'piept '+x.chest+' cm':''}</b></div>`).join('')||'<p class="small">Adaugă prima măsurătoare pentru a începe urmărirea.</p>'}
-$('exportData').onclick=()=>{const out={version:'CALI V10',exportedAt:new Date().toISOString(),profile,history:read(DB.history,[]),measurements:read(DB.measure,[]),days:workouts.map((w,i)=>dayData(i))};const blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='CALI-V10-backup.json';a.click();URL.revokeObjectURL(url)};
-$('resetV10').onclick=()=>{if(!confirm('Ștergi progresul CALI V10, istoricul și măsurătorile? Datele V9 vor rămâne intacte.'))return;for(let i=0;i<14;i++)localStorage.removeItem(dayKey(i));[DB.history,DB.measure].forEach(k=>localStorage.removeItem(k));current=0;localStorage.setItem('cali_v10_current','0');render();renderProgress()};
+$('exportData').onclick=()=>{const out={version:'CALI V11',exportedAt:new Date().toISOString(),profile,history:read(DB.history,[]),measurements:read(DB.measure,[]),days:workouts.map((w,i)=>dayData(i))};const blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='CALI-V11-backup.json';a.click();URL.revokeObjectURL(url)};
+$('resetV11').onclick=()=>{if(!confirm('Ștergi progresul comun CALI V10/V11 (sesiuni, istoric și măsurători)? Datele V9 rămân intacte.'))return;for(let i=0;i<14;i++)localStorage.removeItem(dayKey(i));[DB.history,DB.measure].forEach(k=>localStorage.removeItem(k));current=0;localStorage.setItem('cali_v10_current','0');render();renderProgress()};
 function setTab(tab){['program','progress','recovery','profile'].forEach(t=>$(t+'View').classList.toggle('hidden',t!==tab));document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='progress')renderProgress();if(tab==='profile')renderProfile();if(tab==='recovery')renderCooldown();window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
 renderProfile();render();renderProgress();renderTimer();
