@@ -1,190 +1,393 @@
 <!doctype html>
 <html lang="ro">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#090909"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="manifest" href="./manifest.webmanifest"><link rel="apple-touch-icon" href="./icon-192.png">
-<title>CALI — Home Calisthenics V9</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b0f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<title>CALI V10 — Home Strength & Calisthenics</title>
 <style>
-:root{--bg:#08090b;--panel:#121519;--panel2:#1a1e24;--line:#303741;--text:#f5f6f7;--muted:#a5adb7;--yellow:#ffd400;--green:#16a34a;--red:#dc2626;--blue:#3b82f6}
-*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,textarea{font:inherit}button{border:0;color:inherit;cursor:pointer}.wrap{max-width:850px;margin:auto;padding:0 13px 42px}.top{position:sticky;top:0;z-index:10;background:#090a0cf2;backdrop-filter:blur(15px);border-bottom:1px solid #292d33;padding:calc(11px + env(safe-area-inset-top)) 0 10px}.brandrow{display:flex;align-items:center;gap:11px}.logo{width:43px;height:43px;object-fit:contain;border-radius:12px}.brand{font-weight:1000;font-size:25px;letter-spacing:1px}.tag{font-size:10px;color:var(--muted);letter-spacing:1.3px}.tabs{display:flex;gap:7px;overflow:auto;padding-top:11px}.tabs button{white-space:nowrap;background:#1b2027;border:1px solid #303741;border-radius:11px;padding:9px 12px;font-size:12px;font-weight:850}.tabs button.active{background:var(--yellow);color:#090909;border-color:var(--yellow)}main{padding-top:14px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:14px;margin-bottom:12px}.hero{background:linear-gradient(130deg,#24200b,#151719 55%);border-color:#62520b}.eyebrow{font-size:10px;letter-spacing:1.5px;color:var(--yellow);font-weight:900}.hero h1{font-size:26px;margin:5px 0}.muted{color:var(--muted);font-size:13px;line-height:1.5}.daystrip{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}.daystrip button{background:#20252c;border:1px solid #343b45;border-radius:9px;padding:9px 2px;font-weight:900;font-size:12px}.daystrip button.active{background:var(--yellow);color:#080808;border-color:var(--yellow)}.daystrip button.done{box-shadow:inset 0 -3px var(--green)}h2{font-size:17px;margin:0 0 9px}h3{font-size:15px;margin:0}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.pill{border:1px solid #4b4b37;color:var(--yellow);border-radius:9px;padding:6px 9px;font-size:11px;font-weight:900}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:12px}.stat{background:#20252c;border-radius:11px;padding:10px;text-align:center}.stat b{display:block;font-size:20px}.stat span{font-size:10px;color:var(--muted)}.progress{height:8px;background:#303741;border-radius:99px;overflow:hidden;margin-top:10px}.progress>i{display:block;height:100%;background:var(--yellow);width:0;transition:width .2s}.timer{position:sticky;top:104px;z-index:8;background:#111418f5;border:1px solid #61520b;border-radius:14px;padding:10px;margin-bottom:12px;box-shadow:0 7px 22px #0008}.timer strong{font-size:25px;color:var(--yellow);font-variant-numeric:tabular-nums}.timer button,.btn{background:#292f37;border:1px solid #414954;border-radius:9px;padding:8px 10px;font-size:12px;font-weight:850}.timer button.selected,.btn.primary{background:var(--yellow);color:#080808;border-color:var(--yellow)}.timercontrols{display:flex;gap:5px;flex-wrap:wrap}.exercise{border-top:1px solid #303741;padding:13px 0}.exercise:first-child{border-top:0}.exercisehead{display:flex;gap:9px;align-items:flex-start}.num{background:var(--yellow);color:#090909;border-radius:8px;min-width:27px;text-align:center;padding:5px;font-weight:1000}.muscle{font-size:11px;color:var(--yellow);margin-top:3px}.desc{font-size:13px;color:#c4cbd3;line-height:1.45;margin:8px 0}.cue{font-size:12px;color:var(--muted);background:#1b2027;padding:9px;border-radius:9px;line-height:1.45}.setrow{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}.set{flex:1;min-width:60px;background:#262c34;border:1px solid #48515d;border-radius:9px;padding:10px 4px;font-size:12px;font-weight:900}.set.good{background:#14532d;border-color:#22c55e;color:#dcfce7}.set.bad{background:#7f1d1d;border-color:#ef4444;color:#fee2e2}.set small{display:block;font-size:9px;font-weight:700;margin-top:2px}.recoveryitem{display:flex;justify-content:space-between;gap:12px;border-top:1px solid #303741;padding:9px 0;font-size:13px}.recoveryitem:first-of-type{border-top:0}.tagtime{color:var(--yellow);font-weight:900;white-space:nowrap}.score{display:flex;align-items:center;gap:14px}.scorebig{font-size:37px;font-weight:1000;color:var(--yellow)}.scorebar{height:10px;background:#303741;border-radius:20px;overflow:hidden;margin-top:8px}.scorebar i{display:block;height:100%;background:var(--green)}textarea{width:100%;min-height:70px;background:#0c0f12;color:white;border:1px solid #3a424c;border-radius:10px;padding:10px;margin-top:9px}.full{width:100%;margin-top:9px}.history{border-top:1px solid #303741;padding:9px 0;display:flex;justify-content:space-between;font-size:13px}.notice{border-left:3px solid var(--yellow)}.hidden{display:none!important}.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin:8px 0}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:4px}.foot{font-size:11px;color:#78818c;text-align:center;padding:12px}@media(min-width:650px){.daystrip{grid-template-columns:repeat(14,1fr)}.exercisegrid{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}}
-</style></head>
+:root{--bg:#090b0f;--panel:#121720;--panel2:#19212c;--line:#293443;--text:#f3f6fa;--muted:#9aa8b8;--accent:#d7ff3f;--accent2:#a9d322;--good:#39c782;--bad:#ff6b70;--blue:#70b7ff;--radius:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% -15%,#1b2634 0,#090b0f 48%);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:14px}
+button,input,textarea,select{font:inherit}button{cursor:pointer;color:inherit}
+.app{max-width:980px;margin:auto;padding:0 14px calc(92px + env(safe-area-inset-bottom))}
+.header{position:sticky;top:0;z-index:30;background:#090c11ed;backdrop-filter:blur(18px);border-bottom:1px solid #26303d;padding:calc(10px + env(safe-area-inset-top)) 0 10px}
+.headerin{max-width:980px;margin:auto;padding:0 14px}
+.brandline{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:11px}
+.logo{width:42px;height:42px;border-radius:13px;object-fit:contain;background:#151c26}
+.brandname{font-weight:1000;font-size:22px;letter-spacing:1.5px}
+.brandtag{font-size:9px;color:var(--muted);letter-spacing:1.5px;margin-top:2px}
+.topchip{border:1px solid #46552b;background:#202b15;color:var(--accent);border-radius:99px;padding:7px 10px;font-size:10px;font-weight:900;letter-spacing:.5px}
+.nav{display:flex;gap:7px;overflow:auto;padding-top:11px;scrollbar-width:none}
+.nav button{flex:1;min-width:max-content;border:1px solid #293443;background:#151c26;color:#b8c3d0;border-radius:11px;padding:9px 13px;font-size:11px;font-weight:900}
+.nav button.active{background:var(--accent);border-color:var(--accent);color:#10140a}
+main{padding-top:15px}
+.panel{background:linear-gradient(155deg,#151d28,#10151d);border:1px solid var(--line);border-radius:var(--radius);padding:15px;margin-bottom:12px;box-shadow:0 10px 28px #0002}
+.hero{background:linear-gradient(125deg,#25321b,#17202a 60%,#121720);border-color:#52652c}
+.eyebrow{font-size:9px;letter-spacing:1.6px;color:var(--accent);font-weight:950;text-transform:uppercase}
+h1{font-size:26px;line-height:1.1;margin:7px 0}
+h2{font-size:17px;margin:0 0 10px;letter-spacing:-.2px}
+h3{font-size:14px;margin:0}
+p{margin:7px 0}
+.muted{color:var(--muted);font-size:12px;line-height:1.55}
+.small{font-size:10px;color:var(--muted);line-height:1.45}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rowstart{display:flex;align-items:center;gap:9px}
+.pill{display:inline-flex;align-items:center;gap:5px;border:1px solid #46552b;color:var(--accent);background:#202a16;border-radius:99px;padding:6px 9px;font-size:10px;font-weight:900}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin-top:13px}
+.stat{background:#0d131b;border:1px solid #27313d;border-radius:12px;padding:10px;text-align:center}
+.stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.stat span{font-size:9px;color:var(--muted);display:block;margin-top:2px}
+.daygrid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:12px}
+.daygrid button{background:#1b2430;border:1px solid #303d4d;border-radius:10px;padding:9px 2px;font-size:11px;font-weight:900}
+.daygrid button.active{background:var(--accent);border-color:var(--accent);color:#10140a}
+.daygrid button.done{box-shadow:inset 0 -3px var(--good)}
+.progress{height:7px;border-radius:99px;background:#2b3542;overflow:hidden;margin-top:9px}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .25s}
+.timer{position:sticky;top:115px;z-index:20;background:#111923f5;border:1px solid #586b30;border-radius:15px;padding:11px 12px;margin-bottom:12px;box-shadow:0 9px 25px #0007;backdrop-filter:blur(12px)}
+.timer strong{font-size:26px;color:var(--accent);font-variant-numeric:tabular-nums;letter-spacing:1px}
+.timercontrols{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}
+.btn,.timercontrols button{border:1px solid #354354;background:#202a36;border-radius:10px;padding:9px 11px;font-size:11px;font-weight:900}
+.btn.primary,.timercontrols button.selected{background:var(--accent);border-color:var(--accent);color:#11160a}
+.btn.ghost{background:transparent}
+.btn.danger{border-color:#7b353c;color:#ffb5b8}
+.btn.full{width:100%;margin-top:8px}
+.timerbar{height:5px;background:#2b3542;border-radius:99px;overflow:hidden;margin-top:9px}
+.timerbar i{display:block;height:100%;width:0;background:var(--accent)}
+.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.exercise{border:1px solid #2a3542;background:#111923;border-radius:15px;padding:12px;margin-top:9px}
+.exhead{display:flex;gap:10px;align-items:flex-start}
+.exnum{width:27px;height:27px;flex:0 0 27px;display:grid;place-items:center;border-radius:9px;background:var(--accent);color:#11160a;font-size:12px;font-weight:1000}
+.exmuscle{font-size:10px;color:var(--accent);margin-top:4px;line-height:1.4}
+.exmeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.exmeta span{font-size:9px;color:#c1cbd7;background:#202a36;border:1px solid #303d4d;border-radius:7px;padding:5px 7px}
+.exdesc{font-size:12px;color:#d0d8e2;line-height:1.5;margin:9px 0}
+.cue{background:#1a2531;border-left:3px solid #6f8b37;padding:9px 10px;border-radius:8px;font-size:11px;line-height:1.5;color:#c4cfdb;margin-top:8px}
+.alt{font-size:10px;color:#9eb0c2;margin-top:7px;line-height:1.45}
+.sets{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.setbtn{flex:1;min-width:76px;border:1px solid #3b4858;background:#202a36;border-radius:9px;padding:9px 5px;font-size:10px;font-weight:900}
+.setbtn.done{background:#123d2c;border-color:#2aa66b;color:#b8ffdc}
+.setbtn.skip{background:#492328;border-color:#b54c56;color:#ffd2d4}
+.exfields{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}
+.field label{display:block;color:var(--muted);font-size:9px;font-weight:800;margin-bottom:4px}
+.field input,.field select,.field textarea,.textarea{width:100%;background:#0b1118;color:var(--text);border:1px solid #334153;border-radius:9px;padding:9px;font-size:12px;min-width:0}
+.textarea{min-height:75px;resize:vertical}
+.warmgrid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.warmitem{background:#101822;border:1px solid #293746;border-radius:10px;padding:9px}
+.warmitem b{font-size:11px;display:block}
+.warmitem span{font-size:10px;color:var(--muted);display:block;margin-top:3px;line-height:1.4}
+.metricgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.metric{background:#101822;border:1px solid #293746;border-radius:12px;padding:11px}
+.metric strong{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.metric span{font-size:10px;color:var(--muted)}
+.note{border-left:3px solid var(--blue);background:#142131;padding:10px;border-radius:8px;color:#c7d7e8;font-size:11px;line-height:1.5}
+.goodtext{color:var(--good)}.warntext{color:#ffd27c}
+.divider{height:1px;background:#293443;margin:13px 0}
+.historyrow{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-top:1px solid #293443;font-size:11px}
+.barlist{display:grid;gap:8px}
+.barline{display:grid;grid-template-columns:85px 1fr 35px;align-items:center;gap:8px;font-size:10px;color:#c6d0dc}
+.barline .track{height:8px;border-radius:99px;background:#2b3542;overflow:hidden}
+.barline .track i{display:block;height:100%;background:var(--accent)}
+.measuregrid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.hidden{display:none!important}
+.footer{text-align:center;color:#6f7c8b;font-size:9px;padding:15px}
+.bottomnav{display:none}
+@media(max-width:600px){
+ .app{padding-left:11px;padding-right:11px}
+ .headerin{padding-left:11px;padding-right:11px}
+ .brandname{font-size:20px}
+ .timer{top:116px}
+ .timercontrols button{padding:8px 9px}
+ .daygrid{grid-template-columns:repeat(7,1fr)}
+ .warmgrid{grid-template-columns:1fr}
+ .bottomnav{display:flex;position:fixed;z-index:40;bottom:0;left:0;right:0;padding:8px 9px calc(8px + env(safe-area-inset-bottom));background:#0b1017f5;border-top:1px solid #293443;backdrop-filter:blur(18px);gap:5px}
+ .bottomnav button{flex:1;background:transparent;border:0;color:#9aa8b8;padding:7px 2px;font-size:9px;font-weight:900}
+ .bottomnav button.active{color:var(--accent)}
+ .bottomnav b{display:block;font-size:16px;margin-bottom:3px}
+}
+@media(min-width:700px){.exercisegrid{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}.daygrid{grid-template-columns:repeat(14,1fr)}}
+</style>
+</head>
 <body>
-<header class="top"><div class="wrap"><div class="brandrow"><img class="logo" src="./icon-192.png" alt="CALI"><div><div class="brand">CALI</div><div class="tag">HOME CALISTHENICS • 14 WORKOUTS</div></div></div><nav class="tabs"><button class="active" data-tab="program">PROGRAM</button><button data-tab="recovery">RECUPERARE</button><button data-tab="progress">PROGRES</button></nav></div></header>
-<div class="wrap"><main>
-<section class="card hero"><div class="eyebrow">PROGRAM PERSONAL DE ANTRENAMENT</div><h1>14 ZILE • FULL BODY</h1><div class="muted">Forță · hipertrofie · control tehnic · calistenics</div><div class="stats"><div class="stat"><b>14</b><span>antrenamente diferite</span></div><div class="stat"><b>2–3</b><span>zile pauză între sesiuni</span></div><div class="stat"><b>≤60s</b><span>pauză între serii</span></div></div></section>
-<section class="card"><div class="row"><h2>Alege antrenamentul</h2><span class="pill" id="dayCount">ZIUA 1 / 14</span></div><div class="daystrip" id="days"></div></section>
-<section class="timer"><div class="row"><div><div class="eyebrow">CRONOMETRU PAUZĂ</div><strong id="clock">01:00</strong><div class="muted" id="timerStatus">Pregătit — pornește automat după marcarea unei serii</div></div><div class="timercontrols"><button data-rest="30">30s</button><button data-rest="45">45s</button><button data-rest="60" class="selected">60s</button><button id="pauseTimer">PAUZĂ</button><button id="resetTimer">RESET</button></div></div><div class="progress"><i id="timerBar" style="width:0"></i></div></section>
-<section class="card"><div class="row"><div><div class="eyebrow">SESIUNEA SELECTATĂ</div><h2 id="workoutTitle">ZIUA 1 — FULL BODY</h2></div><span class="pill" id="duration">50–60 MIN</span></div><p class="muted" id="workoutFocus"></p><div class="stats"><div class="stat"><b id="exCount">6</b><span>exerciții</span></div><div class="stat"><b id="setCount">0/0</b><span>serii marcate</span></div><div class="stat"><b id="percent">0%</b><span>progres</span></div></div><div class="progress"><i id="workoutBar"></i></div><div class="legend"><span><i class="dot" style="background:#16a34a"></i>Serie terminată</span><span><i class="dot" style="background:#dc2626"></i>Serie nefinalizată</span><span><i class="dot" style="background:#48515d"></i>Nemarcată</span></div></section>
-<section class="card"><h2>Încălzire — 6–8 minute</h2><p class="muted">2 minute mobilizare generală, rotații controlate ale umerilor și încheieturilor, 10 genuflexiuni fără greutate, 8 scapular push-ups, 5–6 scapular pull-ups și 1–2 serii ușoare din primul exercițiu. Nu începe seriile de lucru la rece.</p></section>
-<section class="card"><h2>Exercițiile zilei</h2><p class="muted">Pentru fiecare serie, apasă verde dacă ai terminat-o sau roșu dacă nu ai reușit. Cronometrul pornește automat la fiecare marcare.</p><div id="exerciseList" class="exercisegrid"></div></section>
-<section class="card"><h2>Nota CALI — calcul automat</h2><div class="score"><div class="scorebig" id="score">—</div><div><b>/ 10</b><div class="muted" id="scoreText">Nota apare după marcarea seriilor.</div></div></div><div class="scorebar"><i id="scoreBar" style="width:0"></i></div><p class="muted" style="margin-bottom:0">Formula: serii finalizate ÷ total serii planificate × 10. Seriile roșii și cele nemarcate nu intră la reușite.</p><textarea id="notes" placeholder="Observații opționale: nivel de energie, dificultăți, progres tehnic..."></textarea><button class="btn primary full" id="finish">FINALIZEAZĂ ȘI SALVEAZĂ ANTRENAMENTUL</button><div class="muted" id="saveMsg"></div></section>
-<section class="card notice"><h2>Recuperare după antrenament</h2><p class="muted">Execută protocolul după fiecare sesiune. Nu forța întinderile; respirație lentă și amplitudine confortabilă.</p><div id="cooldown"></div></section>
-<section class="card"><h2>Recomandări pentru progres</h2><p class="muted">Lasă 48–72 de ore între antrenamente. Încearcă să crești treptat dificultatea, nu să forțezi eșecul la fiecare serie. Oprește seria când tehnica se degradează. Pentru hipertrofie, păstrează de regulă 1–3 repetări în rezervă.</p></section>
-<section class="card hidden" id="progressPanel"><h2>Istoric CALI</h2><div id="history"></div><div class="muted" id="overall"></div>
-<div class="divider" style="height:1px;background:#303741;margin:16px 0"></div>
-<h2>Administrare date</h2><p class="muted">Resetează o singură zi, întregul program sau doar istoricul. Fiecare acțiune cere confirmare înainte de ștergere.</p>
-<button class="btn full" id="resetDay">RESET ZIUA SELECTATĂ</button>
-<button class="btn full" id="resetProgram" style="border-color:#dc2626;color:#fecaca">RESET PROGRAM 14 ZILE</button>
-<button class="btn full" id="resetHistory">RESET ISTORIC ȘI STATISTICI</button>
-<div class="muted" id="resetMsg" aria-live="polite" style="margin-top:8px"></div>
+<header class="header"><div class="headerin">
+ <div class="brandline"><div class="brand"><img class="logo" src="./icon-192.png" alt="CALI"><div><div class="brandname">CALI <span style="color:var(--accent)">V10</span></div><div class="brandtag">HOME STRENGTH • CALISTHENICS</div></div></div><span class="topchip">14 WORKOUTS · 4/WEEK</span></div>
+ <nav class="nav" id="topNav">
+  <button class="active" data-tab="program">PROGRAM</button><button data-tab="progress">PROGRES</button><button data-tab="recovery">RECUPERARE</button><button data-tab="profile">PROFIL</button>
+ </nav>
+</div></header>
+<div class="app"><main>
+<section id="programView">
+ <section class="panel hero">
+  <div class="eyebrow">PROGRAM PERSONALIZAT</div><h1>Forță · hipertrofie · recompoziție</h1>
+  <p class="muted">14 sesiuni Full Body, executate în ritm de 4 antrenamente pe săptămână. Nu sunt 14 zile consecutive: alternează antrenamentele cu zile de recuperare.</p>
+  <div class="stats"><div class="stat"><b>4×</b><span>antrenamente / săptămână</span></div><div class="stat"><b>1–3</b><span>repetări în rezervă</span></div><div class="stat"><b>45–65′</b><span>durată orientativă</span></div></div>
+ </section>
+ <section class="panel">
+  <div class="sectionhead"><h2>Selectează sesiunea</h2><span class="pill" id="dayCount">SESIUNEA 1/14</span></div>
+  <div class="daygrid" id="days"></div>
+  <div class="progress"><i id="dayProgress"></i></div>
+  <p class="small" id="cycleHint">Ciclul 1 · bază tehnică și calibrare</p>
+ </section>
+ <section class="timer">
+  <div class="row"><div><div class="eyebrow">TIMER DE PAUZĂ</div><strong id="clock">01:30</strong><div class="small" id="timerStatus">Alege o durată sau marchează o serie.</div></div>
+   <div class="timercontrols"><button data-rest="60">60s</button><button data-rest="90" class="selected">90s</button><button data-rest="120">120s</button><button data-rest="150">150s</button><button id="pauseTimer">PAUZĂ</button><button id="resetTimer">RESET</button></div>
+  </div><div class="timerbar"><i id="timerBar"></i></div>
+  <div class="row" style="margin-top:7px"><span class="small">Alertă sonoră în 3 tonuri + vibrație, dacă este suportată</span><button class="btn ghost" id="testSound">TEST SUNET</button></div>
+ </section>
+ <section class="panel">
+  <div class="sectionhead"><div><div class="eyebrow">SESIUNEA SELECTATĂ</div><h2 id="workoutTitle">ANTRENAMENT 1 · A</h2></div><span class="pill" id="duration">50–60 MIN</span></div>
+  <p class="muted" id="workoutFocus"></p>
+  <div class="stats"><div class="stat"><b id="exCount">6</b><span>exerciții</span></div><div class="stat"><b id="setCount">0/0</b><span>serii bifate</span></div><div class="stat"><b id="percent">0%</b><span>serii reușite</span></div></div>
+  <div class="progress"><i id="workoutBar"></i></div>
+ </section>
+ <section class="panel">
+  <div class="sectionhead"><h2>Încălzire specifică</h2><span class="pill">6–9 MIN</span></div>
+  <p class="muted">Execută în ordinea de mai jos. Încălzirea pregătește exact tiparele de mișcare din sesiunea curentă; nu trebuie să obosească musculatura.</p>
+  <div class="warmgrid" id="warmup"></div>
+ </section>
+ <section class="panel">
+  <div class="sectionhead"><h2>Exercițiile antrenamentului</h2><span class="small">Bifează fiecare serie după execuție</span></div>
+  <p class="muted">Păstrează 1–3 repetări în rezervă la majoritatea seriilor. Oprește seria dacă pierzi controlul sau amplitudinea. Pauzele sunt individualizate în funcție de exercițiu.</p>
+  <div id="exerciseList" class="exercisegrid"></div>
+ </section>
+ <section class="panel">
+  <h2>Evaluarea de după antrenament</h2>
+  <p class="muted">Completează durata și efortul perceput. Estimarea calorică este orientativă, nu o măsurare directă.</p>
+  <div class="exfields">
+   <div class="field"><label for="durationMin">Durată totală (minute)</label><input id="durationMin" type="number" min="10" max="180" value="55"></div>
+   <div class="field"><label for="rpe">Efort perceput (RPE 1–10)</label><select id="rpe"><option value="4">4 · Ușor</option><option value="5">5 · Moderat</option><option value="6" selected>6 · Moderat-intens</option><option value="7">7 · Intens</option><option value="8">8 · Foarte intens</option><option value="9">9 · Aproape maxim</option></select></div>
+   <div class="field"><label for="energy">Energie înainte (1–5)</label><select id="energy"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div>
+   <div class="field"><label for="sleep">Somn noaptea trecută (ore)</label><input id="sleep" type="number" min="0" max="16" step=".5" placeholder="Ex. 7.5"></div>
+  </div>
+  <div class="field" style="margin-top:8px"><label for="sessionNotes">Observații / recuperare / dificultăți</label><textarea class="textarea" id="sessionNotes" placeholder="Ex.: am păstrat 2 repetări în rezervă, ultima serie la tracțiuni a fost dificilă..."></textarea></div>
+  <div class="metricgrid" style="margin-top:10px">
+   <div class="metric"><strong id="calorieEstimate">—</strong><span>kcal estimate · interval</span></div>
+   <div class="metric"><strong id="sessionScore">—</strong><span>scor de completare / 10</span></div>
+  </div>
+  <p class="small" id="calorieMethod">Estimarea se actualizează după durata, greutatea și RPE introduse în Profil.</p>
+  <button class="btn primary full" id="finish">SALVEAZĂ EVALUAREA SESIUNII</button>
+  <div class="small" id="saveMsg" aria-live="polite"></div>
+ </section>
+ <section class="panel">
+  <h2>Principiul de progresie</h2>
+  <div class="note"><b>Double progression:</b> încearcă să crești repetările în intervalul prescris păstrând 1–3 RIR. Când atingi limita superioară la toate seriile, cu tehnică bună și minimum 2 RIR, treci la o variantă mai dificilă, crești amplitudinea sau încetinești excentricul. La ganterele de 10 kg, folosește progresii unilaterale, tempo controlat și pauze, nu repetări forțate.</div>
+  <p class="muted">Nu retesta maximul la fiecare antrenament. Repetă testele submaximale la 4–6 săptămâni, în condiții similare.</p>
+ </section>
 </section>
-<section class="card hidden" id="recoveryPanel"><h2>Protocol de recuperare</h2><p class="muted">Recuperarea imediată este inclusă după fiecare antrenament. În zilele dintre sesiuni: mers ușor, mobilitate fără durere și somn adecvat. Evită antrenarea intensă a aceleiași grupe dacă persistă febra musculară sau scade performanța.</p><div class="recoveryitem"><span>Respirație nazală + mers lent</span><b class="tagtime">2 min</b></div><div class="recoveryitem"><span>Mobilitate toracică și rotații controlate</span><b class="tagtime">1 min</b></div><div class="recoveryitem"><span>Stretching flexori șold</span><b class="tagtime">1 min / parte</b></div><div class="recoveryitem"><span>Stretching piept și biceps la perete</span><b class="tagtime">1 min / parte</b></div><div class="recoveryitem"><span>Poziția copilului + respirație</span><b class="tagtime">2 min</b></div></section>
-<div class="foot">CALI • HOME CALISTHENICS • V9</div>
+
+<section id="progressView" class="hidden">
+ <section class="panel hero"><div class="eyebrow">DASHBOARD</div><h1>Progresul tău</h1><p class="muted">Urmărim performanța, consistența și tendințele corporale. Aplicația nu pretinde că măsoară direct masa musculară sau procentul de grăsime.</p>
+ <div class="stats"><div class="stat"><b id="completedCount">0</b><span>sesiuni salvate</span></div><div class="stat"><b id="avgScore">—</b><span>scor mediu</span></div><div class="stat"><b id="avgCalories">—</b><span>kcal / sesiune</span></div></div></section>
+ <section class="panel"><h2>Volum săptămânal estimat</h2><p class="muted">Serii directe și serii compuse atribuite orientativ grupelor musculare. Interpretarea este aproximativă, nu echivalează cu o măsurare fiziologică exactă.</p><div id="volumeBars" class="barlist"></div></section>
+ <section class="panel"><h2>Istoric antrenamente</h2><div id="history"></div><p class="small" id="overall"></p></section>
+ <section class="panel"><h2>Monitorizare corporală</h2><p class="muted">Introdu măsurători în aceleași condiții, ideal dimineața. Pentru recompoziție, urmărește împreună talia, greutatea și performanța.</p>
+  <div class="measuregrid">
+   <div class="field"><label for="measureWeight">Greutate (kg)</label><input id="measureWeight" type="number" min="30" max="250" step=".1" placeholder="76"></div>
+   <div class="field"><label for="measureWaist">Talie (cm)</label><input id="measureWaist" type="number" min="40" max="180" step=".5" placeholder="opțional"></div>
+   <div class="field"><label for="measureArm">Braț (cm) – opțional</label><input id="measureArm" type="number" min="15" max="70" step=".5"></div>
+   <div class="field"><label for="measureChest">Piept (cm) – opțional</label><input id="measureChest" type="number" min="50" max="180" step=".5"></div>
+  </div>
+  <button class="btn primary full" id="saveMeasure">SALVEAZĂ MĂSURĂTORILE</button>
+  <div id="measureHistory" style="margin-top:8px"></div>
+  <div class="note" style="margin-top:10px">Semnale compatibile cu recompoziția: talie stabilă sau în scădere, greutate relativ stabilă și progres la exerciții. Acestea sunt indicii, nu dovada directă a kilogramelor de masă musculară câștigate.</div>
+ </section>
+ <section class="panel"><h2>Backup și date</h2><p class="muted">Exportă datele CALI V10 pentru a le păstra. Datele V9 existente rămân în memoria locală și nu sunt șterse de actualizare.</p>
+ <button class="btn full" id="exportData">EXPORTĂ BACKUP JSON</button>
+ <button class="btn danger full" id="resetV10">RESET PROGRES V10</button>
+ <p class="small" id="legacyInfo"></p></section>
+</section>
+
+<section id="recoveryView" class="hidden">
+ <section class="panel hero"><div class="eyebrow">PREHAB · MOBILITY · RECOVERY</div><h1>Recuperare inteligentă</h1><p class="muted">Stretching-ul de după antrenament este confortabil, fără durere și nu înlocuiește somnul, alimentația sau zilele de repaus.</p></section>
+ <section class="panel"><h2>Protocol după sesiunea curentă</h2><p class="muted">Ajustat în funcție de musculatura solicitată în antrenamentul selectat.</p><div id="cooldownList"></div></section>
+ <section class="panel"><h2>Zile fără antrenament</h2>
+  <div class="warmitem"><b>Mers ușor</b><span>15–30 minute, ritm conversațional, dacă te simți bine.</span></div>
+  <div class="warmitem" style="margin-top:7px"><b>Mobilitate blândă</b><span>5–10 minute pentru șolduri, coloană toracică și umeri, fără a forța amplitudinea.</span></div>
+  <div class="warmitem" style="margin-top:7px"><b>Recuperare</b><span>Lasă, de regulă, cel puțin o zi între sesiuni solicitante; ajustează dacă febra musculară afectează mișcarea sau performanța.</span></div>
+ </section>
+</section>
+
+<section id="profileView" class="hidden">
+ <section class="panel hero"><div class="eyebrow">SETĂRILE SPORTIVULUI</div><h1>Profil și obiective</h1><p class="muted">Datele de mai jos sunt folosite pentru estimări și monitorizare. Le poți modifica oricând.</p></section>
+ <section class="panel"><h2>Date de bază</h2>
+  <div class="exfields">
+   <div class="field"><label for="profileWeight">Greutate corporală (kg)</label><input id="profileWeight" type="number" min="30" max="250" step=".1" value="76"></div>
+   <div class="field"><label for="profileHeight">Înălțime (cm) – opțional</label><input id="profileHeight" type="number" min="120" max="230" placeholder="opțional"></div>
+   <div class="field"><label for="profileAge">Vârstă – opțional</label><input id="profileAge" type="number" min="18" max="100" placeholder="opțional"></div>
+   <div class="field"><label for="profileGoal">Obiectiv</label><select id="profileGoal"><option>Recompoziție corporală</option><option>Creștere musculară</option><option>Definire</option><option>Forță și calisthenics</option></select></div>
+  </div>
+  <button class="btn primary full" id="saveProfile">SALVEAZĂ PROFILUL</button>
+ </section>
+ <section class="panel"><h2>Țintă orientativă de proteine</h2><div class="metricgrid"><div class="metric"><strong id="proteinLow">106 g</strong><span>prag orientativ inferior / zi</span></div><div class="metric"><strong id="proteinHigh">152 g</strong><span>prag orientativ superior / zi</span></div></div><p class="muted">Calcul orientativ 1,4–2,0 g/kg/zi pentru persoane active. Nu reprezintă o prescripție medicală și trebuie adaptat alimentației și stării de sănătate.</p></section>
+ <section class="panel"><h2>Echipamentul disponibil</h2><div class="warmgrid">
+  <div class="warmitem"><b>Bară de tracțiuni</b><span>Priză pronată, supinată și neutră.</span></div>
+  <div class="warmitem"><b>Paralele ajustabile</b><span>Dips, flotări și suporturi pentru L-sit.</span></div>
+  <div class="warmitem"><b>Inele</b><span>Ramat, flotări, hamstring curls și progresii.</span></div>
+  <div class="warmitem"><b>Gantere până la 10 kg fiecare</b><span>Unilateral, tempo și amplitudine controlată.</span></div>
+  <div class="warmitem"><b>Ab wheel</b><span>Anti-extensie și control abdominal.</span></div>
+  <div class="warmitem"><b>Benzi elastice</b><span>Doar variante ținute în mâini sau fixate sub tălpi; fără ancorare de obiecte.</span></div>
+ </div></section>
+ <section class="panel"><h2>Test inițial de flotări</h2><p class="muted">Maximul actual nu a fost completat. Nu îl vom inventa. Poți introduce ulterior un test strict, o singură serie, oprită când forma se degradează.</p><div class="field"><label for="pushMax">Flotări stricte consecutive</label><input id="pushMax" type="number" min="0" max="150" placeholder="Completează după test"></div><button class="btn primary full" id="savePushMax">SALVEAZĂ TESTUL</button><div class="small" id="pushMsg"></div></section>
+</section>
+<div class="footer">CALI V10 · HOME STRENGTH & CALISTHENICS · OFFLINE FIRST</div>
 </main></div>
+<div class="bottomnav" id="bottomNav">
+ <button class="active" data-tab="program"><b>⌂</b>PROGRAM</button><button data-tab="progress"><b>↗</b>PROGRES</button><button data-tab="recovery"><b>⌁</b>RECUPERARE</button><button data-tab="profile"><b>◉</b>PROFIL</button>
+</div>
 <script>
-const workouts = [
-{title:'ZIUA 1 — FULL BODY A',focus:'Tracțiune verticală, împins la inele, genuflexiune și lanț posterior.',ex:[
-['Tracțiuni pronate la bară','Spate · biceps','4 × 5–8','Pornește din atârnat activ. Trage coatele în jos, du pieptul spre bară și evită balansul.','90–120 sec'],
-['Dips la paralele','Piept · triceps','3 × 6–10','Coboară controlat până la amplitudinea confortabilă, umerii rămân activi. Nu forța adâncimea.','60 sec'],
-['Bulgarian split squat cu gantere','Cvadricepși · fesieri','3 × 8 / picior','Trunchi ușor înclinat, genunchiul urmărește vârful piciorului. Coboară lent.','60 sec'],
-['Ring row cu picioarele avansate','Spate · deltoid posterior','3 × 8–12','Corp rigid, omoplați retrași. Ajustează unghiul pentru repetări curate.','60 sec'],
-['Îndreptări românești cu gantere','Femurali · fesieri','3 × 10–12','Șoldurile înapoi, genunchi moi, ganterele aproape de coapse.','60 sec'],
-['Ab wheel rollout','Core','3 × 6–10','Încordează abdomenul și fesierii; oprește amplitudinea înainte să se arcuiască lombarul.','60 sec']]},
-{title:'ZIUA 2 — FULL BODY B',focus:'Priză supinată, împins vertical, unilateral și stabilitate.',ex:[
-['Chin-up (priză supinație)','Spate · biceps','4 × 5–8','Palmele spre tine. Menține coatele aproape de trunchi și coboară complet controlat.','60 sec'],
-['Pike push-up cu picioarele ridicate','Umeri · triceps','3 × 6–10','Șoldurile sus; coboară capul ușor înaintea palmelor. Nu pierde controlul scapulelor.','60 sec'],
-['Goblet squat cu pauză jos','Cvadricepși · fesieri','3 × 10','Ține gantera la piept, pauză 2 secunde jos, genunchii în linie cu vârfurile.','60 sec'],
-['Flotări la mânere, tempo 3-1-1','Piept · triceps','3 × 8–12','Coboară în 3 secunde, pauză scurtă jos, împinge fără să arcuiești lombarul.','60 sec'],
-['Biceps curl cu gantere, alternat','Biceps','3 × 10 / braț','Cotul fix lângă corp; rotește palma în sus și evită balansul.','45 sec'],
-['Reverse crunch','Abdomen','3 × 12–15','Rulează bazinul spre coaste, nu balansa picioarele.','45 sec']]},
-{title:'ZIUA 3 — FULL BODY C',focus:'Inele, control unilateral, gambe și anti-extensie.',ex:[
-['Tracțiuni la inele, priză neutră','Spate · biceps','4 × 6–8','Lasă încheieturile să se rotească natural; menține coastele coborâte.','60 sec'],
-['Ring push-up cu inele joase','Piept · triceps · core','3 × 8–12','Inelele stabile, coatele la aproximativ 30–45°; corpul în linie dreaptă.','60 sec'],
-['Reverse lunge cu gantere','Cvadricepși · fesieri','3 × 8 / picior','Pas înapoi suficient de lung, genunchiul din față stabil, trunchiul controlat.','60 sec'],
-['Single-leg Romanian deadlift','Femurali · fesieri','3 × 8 / picior','Bazinul rămâne drept; coboară doar cât poți menține echilibrul și spatele neutru.','60 sec'],
-['Ridicări pe vârfuri pe un picior','Gambe','3 × 12–15 / picior','Sprijină-te ușor, pauză sus și coboară lent până la întindere confortabilă.','45 sec'],
-['Hollow body hold','Core','3 × 20–35 sec','Lombarul lipit de sol; îndoaie genunchii dacă pierzi poziția.','45 sec']]},
-{title:'ZIUA 4 — FULL BODY D',focus:'Tracțiuni cu volum moderat, dips la inele și forță de picioare.',ex:[
-['Pull-up priză neutră / paralelă','Spate · biceps','3 × 6–8','Umeri departe de urechi, trage fără impuls și coboară în 2–3 secunde.','60 sec'],
-['Ring dip asistat cu picioarele','Piept · triceps','3 × 5–8','Inelele aproape de corp, control la coborâre. Folosește sprijinul picioarelor dacă e necesar.','60 sec'],
-['Step-up pe suport stabil cu gantere','Cvadricepși · fesieri','3 × 8 / picior','Alege o treaptă solidă; împinge prin piciorul de sus fără impuls de la cel de jos.','60 sec'],
-['Band-resisted push-up (bandă pe spate)','Piept · triceps','3 × 8–12','Banda trece pe spate și este ținută în palme; verifică prinderea înainte de fiecare serie.','60 sec'],
-['Ramat cu gantera, sprijin pe bancă/scaun stabil','Spate','3 × 10 / braț','Trage cotul spre șold, fără rotația trunchiului.','45 sec'],
-['Dead bug cu bandă în mâini','Core','3 × 8 / parte','Apasă brațele în sus contra benzii ținute în mâini; extinde piciorul fără să ridici lombarul.','45 sec']]},
-{title:'ZIUA 5 — FULL BODY E',focus:'Tempo, unilateral și stabilitate scapulară.',ex:[
-['Chin-up cu coborâre lentă','Spate · biceps','3 × 4–6','Urcă asistat dacă este nevoie și coboară în 4 secunde. Fără repetări forțate.','60 sec'],
-['Archer push-up progresie','Piept · triceps','3 × 5 / parte','Deplasează gradual greutatea spre brațul de lucru; păstrează șoldurile aliniate.','60 sec'],
-['Front-foot elevated split squat','Cvadricepși · fesieri','3 × 8 / picior','Ridică ușor piciorul din față pe o suprafață stabilă, coboară controlat.','60 sec'],
-['Ring face pull','Deltoid posterior · spate superior','3 × 12','Trage inelele spre frunte, coatele sus, fără arcuirea spatelui.','45 sec'],
-['Dumbbell pullover pe podea','Dorsali · piept','3 × 10–12','Coastele jos, coatele ușor flexate; folosește amplitudine fără disconfort la umăr.','45 sec'],
-['Side plank','Core lateral','3 × 25–40 sec / parte','Șoldurile sus, corpul drept; nu roti trunchiul.','45 sec']]},
-{title:'ZIUA 6 — FULL BODY F',focus:'Forță de împins, posterior chain și control abdominal.',ex:[
-['Pull-up priză largă moderată','Spate','3 × 5–8','Priză doar puțin mai largă decât umerii; nu forța dacă apare disconfort.','60 sec'],
-['Dips la paralele, tempo 3 sec','Piept · triceps','3 × 6–8','Coboară în 3 secunde, menține umerii activi și evită amplitudinea dureroasă.','60 sec'],
-['Dumbbell sumo squat','Cvadricepși · adductori · fesieri','3 × 10–12','Poziție largă confortabilă, genunchii urmăresc vârfurile.','60 sec'],
-['Ring hamstring curl','Femurali','3 × 8–12','Culcat pe spate, călcâiele în inele; ridică bazinul și flexează genunchii lent.','60 sec'],
-['Band pull-apart','Spate superior · deltoid posterior','3 × 15','Banda ținută în mâini la nivelul pieptului; depărtează palmele fără să ridici umerii.','45 sec'],
-['Hanging knee raise','Abdomen','3 × 8–12','Ridică genunchii fără balans și rulează ușor bazinul spre coaste.','45 sec']]},
-{title:'ZIUA 7 — FULL BODY G',focus:'Sesiune tehnică, mișcări controlate și volum moderat.',ex:[
-['Scapular pull-up + pull-up','Spate · control scapular','3 × 5–6','Începe cu depresia omoplaților, apoi execută tracțiunea. Fără balans.','60 sec'],
-['Pseudo planche push-up','Piept · umeri · triceps','3 × 6–8','Palmele lângă talie cât permite mobilitatea; înclină ușor umerii înainte.','60 sec'],
-['Cossack squat asistat','Adductori · cvadricepși','3 × 6 / parte','Mută greutatea lateral, păstrează călcâiul piciorului îndoit pe sol.','60 sec'],
-['Ring row cu priză supinată','Spate · biceps','3 × 10','Palmele spre tine, coatele aproape de corp și corpul rigid.','45 sec'],
-['Glute bridge cu ganteră','Fesieri','3 × 12','Bazinul urcă prin contracția fesierilor, fără hiperextensie lombară.','45 sec'],
-['Ab wheel din genunchi, amplitudine scurtă','Core','3 × 6–8','Păstrează abdomenul încordat și revino înainte să pierzi poziția lombară.','60 sec']]},
-{title:'ZIUA 8 — FULL BODY H',focus:'A doua jumătate: variații de priză, unilateral și lanț posterior.',ex:[
-['Pull-up priză supinație îngustă','Spate · biceps','4 × 5–8','Priză confortabilă, coatele coboară spre șolduri; evită balansul.','60 sec'],
-['Ring push-up cu picioarele ridicate','Piept superior · triceps','3 × 8–10','Ridică picioarele doar pe suport stabil; inelele rămân sub control.','60 sec'],
-['Goblet squat 1½ rep','Cvadricepși · fesieri','3 × 8','Coboară complet, urcă la jumătate, revino jos și apoi ridică-te complet.','60 sec'],
-['Ring reverse fly','Deltoid posterior · spate superior','3 × 8–10','Deschide brațele controlat, coatele ușor flexate; adaptează unghiul.','45 sec'],
-['Dumbbell Romanian deadlift unilateral asistat','Femurali · fesieri','3 × 8 / picior','Ține-te ușor de un suport stabil; șoldurile rămân paralele cu solul.','60 sec'],
-['Reverse crunch cu pauză','Abdomen','3 × 10–12','Pauză o secundă în poziția scurtată; nu folosi inerția.','45 sec']]},
-{title:'ZIUA 9 — FULL BODY I',focus:'Dips, tracțiune orizontală, picioare și gambe.',ex:[
-['Ring chin-up','Spate · biceps','3 × 6–8','Priză supinată la inele; controlează rotația și coborârea.','60 sec'],
-['Dips la paralele cu pauză sus','Piept · triceps','3 × 6–10','Blochează controlat coatele sus, fără hiperextensie; coboară în siguranță.','60 sec'],
-['Dumbbell reverse lunge','Cvadricepși · fesieri','3 × 10 / picior','Pas înapoi și coborâre verticală; păstrează echilibrul.','60 sec'],
-['Ring row, picioare ridicate dacă poți','Spate · biceps','3 × 8–10','Crește dificultatea doar dacă menții corpul drept și omoplații controlați.','60 sec'],
-['Calf raise cu gantere','Gambe','4 × 12–20','Amplitudine completă, pauză sus 2 secunde și coborâre lentă.','45 sec'],
-['Plank shoulder taps','Core · stabilitate','3 × 16–20 atingeri','Depărtează picioarele dacă este nevoie; bazinul nu se rotește.','45 sec']]},
-{title:'ZIUA 10 — FULL BODY J',focus:'Control excentric, umeri și lanț posterior.',ex:[
-['Pull-up negative','Spate · biceps','3 × 4–5','Urcă în poziția de sus în siguranță și coboară în 5 secunde.','60 sec'],
-['Pike push-up','Umeri · triceps','4 × 6–10','Capul coboară între palme, șoldurile rămân sus, împinge podeaua.','60 sec'],
-['Bulgarian split squat, tempo 3 sec','Picioare','3 × 8 / picior','Trei secunde coborâre, pauză scurtă, urcare fără balans.','60 sec'],
-['Ring triceps extension','Triceps','3 × 8–12','Corpul înclinat, coatele fixe; extinde antebrațele fără să arcuiești spatele.','45 sec'],
-['Band good morning (banda sub tălpi)','Femurali · fesieri','3 × 12','Banda trecută peste umeri, ținută cu mâinile; șoldurile înapoi, spate neutru.','45 sec'],
-['Hollow rocks / hold','Core','3 × 15–20 sec','Alege hold dacă balansul compromite lombarul.','45 sec']]},
-{title:'ZIUA 11 — FULL BODY K',focus:'Stabilitate la inele, flotări dificile și picioare.',ex:[
-['Archer pull-up progresie asistată','Spate · biceps','3 × 3–5 / parte','Folosește banda doar dacă o poți fixa sigur; alternativ, archer row la inele. Fără smucituri.','60 sec'],
-['Ring dip','Piept · triceps · stabilizatori','3 × 4–6','Începe doar dacă ai control bun; inelele aproape de corp, coborâre scurtă și lentă.','60 sec'],
-['Dumbbell step-up','Cvadricepși · fesieri','3 × 10 / picior','Suport stabil și suficient de jos; urcă fără impuls din piciorul de jos.','60 sec'],
-['Ring body saw','Core · umeri','3 × 8–10','Antebrațele în inele joase, deplasează corpul puțin înainte-înapoi fără extensie lombară.','45 sec'],
-['Dumbbell lateral raise','Deltoid lateral','3 × 12–15','Greutăți mici, coatele moi, ridică până aproape de nivelul umerilor.','45 sec'],
-['Single-leg calf raise','Gambe','3 × 15 / picior','Sprijin ușor, urcare completă și coborâre lentă.','45 sec']]},
-{title:'ZIUA 12 — FULL BODY L',focus:'Volum echilibrat, priză neutră și control al trunchiului.',ex:[
-['Pull-up priză neutră','Spate · biceps','3 × 6–8','Menține încheieturile neutre și coatele orientate în jos.','60 sec'],
-['Push-up cu mânere, deficit controlat','Piept · triceps','3 × 8–12','Coboară între mânere doar până la amplitudine fără disconfort la umăr.','60 sec'],
-['Goblet squat','Cvadricepși · fesieri','4 × 10','Ține trunchiul stabil și genunchii aliniați cu vârfurile.','60 sec'],
-['Ring row unilateral asistat','Spate','3 × 6 / parte','Ține ambele inele și folosește brațul liber doar cât este necesar pentru asistență.','60 sec'],
-['Dumbbell floor press','Piept · triceps','3 × 10–12','Coatele ating ușor podeaua; încheieturile rămân deasupra coatelor.','45 sec'],
-['Ab wheel rollout scurt','Core','3 × 8','Nu extinde mai mult decât poți controla; expiră la revenire.','60 sec']]},
-{title:'ZIUA 13 — FULL BODY M',focus:'Sesiune de consolidare: tehnică strictă și unilateral.',ex:[
-['Chin-up cu pauză la jumătate','Spate · biceps','3 × 5–6','Oprește 1 secundă la 90° cot, apoi continuă fără balans.','60 sec'],
-['Ring push-up cu pauză jos','Piept · triceps','3 × 8','Pauză scurtă fără relaxarea umerilor; inelele rămân stabile.','60 sec'],
-['Pistol squat asistat la inele','Cvadricepși · fesieri','3 × 5–6 / picior','Folosește inelele pentru echilibru, nu pentru a te trage în sus.','60 sec'],
-['Ring face pull to external rotation','Deltoid posterior · rotatori','3 × 10','Trage spre frunte și rotește antebrațele înapoi doar cât este confortabil.','45 sec'],
-['Dumbbell hip hinge','Femurali · fesieri','3 × 12','Mișcare din șold, coloană neutră, ganterele aproape de corp.','45 sec'],
-['Hanging knee raise cu pauză','Abdomen','3 × 8–10','Pauză sus 1 secundă și evită balansul.','45 sec']]},
-{title:'ZIUA 14 — FULL BODY N',focus:'Închidere de ciclu: mișcări compuse, amplitudine controlată și evaluarea progresului.',ex:[
-['Pull-up strict','Spate · biceps','3 × 5–8','Repetări curate, fără eșec tehnic; compară cu prima zi.','60 sec'],
-['Dips la paralele','Piept · triceps','3 × 6–10','Coboară controlat și menține umerii stabili.','60 sec'],
-['Dumbbell squat to calf raise','Picioare · gambe','3 × 10–12','Ridică-te din genuflexiune și continuă pe vârfuri fără să pierzi echilibrul.','60 sec'],
-['Ring row tempo 3 sec','Spate','3 × 8–10','Trage sternul spre inele, menține o secundă și coboară în 3 secunde.','60 sec'],
-['Ring triceps extension','Triceps','3 × 10','Coatele rămân fixe; reglează unghiul pentru execuție strictă.','45 sec'],
-['Ab wheel sau plank','Core','3 × 8–10 / 30–45 sec','Alege varianta care permite control lombar complet.','45 sec']]}
+const $=id=>document.getElementById(id);
+const DB={day:'cali_v10_day_',history:'cali_v10_history',profile:'cali_v10_profile',measure:'cali_v10_measurements'};
+const defaultProfile={weight:76,height:'',age:'',goal:'Recompoziție corporală'};
+function read(key,fallback){try{const x=JSON.parse(localStorage.getItem(key));return x??fallback}catch{return fallback}}
+function write(key,val){localStorage.setItem(key,JSON.stringify(val))}
+let profile={...defaultProfile,...read(DB.profile,{})};
+let current=Number(localStorage.getItem('cali_v10_current')||0),rest=90,remaining=90,timer=null,paused=false,audioCtx=null;
+const E=(name,muscle,sets,reps,restSec,desc,cue,easier,harder,groups,kind='bodyweight')=>({name,muscle,sets,reps,rest:restSec,desc,cue,easier,harder,groups,kind});
+const A=[
+ E('Tracțiuni pronate','Spate · biceps',3,'4–7',120,'Priză puțin mai largă decât umerii. Pornește din atârnat activ și trage coatele în jos.','Fără balans; coboară controlat 2–3 secunde. Păstrează 1–3 repetări în rezervă.','Tracțiuni cu amplitudine asistată prin sprijinul vârfurilor pe sol, dacă bara permite.','Pauză de 1 sec. sus sau coborâre de 3 sec.',['spate','biceps']),
+ E('Flotări la inele','Piept · triceps · core',3,'8–12',90,'Inelele la nivel confortabil, corpul în linie dreaptă, coatele la 30–45°.','Reglează înălțimea inelelor astfel încât ultimele repetări să rămână curate.','Flotări la paralele sau flotări înclinate.','Coboară inelele sau adaugă pauză de 1 sec. jos.',['piept','triceps','umeri']),
+ E('Bulgarian split squat cu gantere','Cvadricepși · fesieri',3,'8–12 / picior',120,'Piciorul din spate pe suport stabil, gantere în mâini. Coboară vertical și controlat.','Folosește amplitudine tolerată și genunchiul urmărește direcția vârfului.','Split squat fără gantere și cu sprijin pentru echilibru.','Tempo 3 sec. la coborâre sau 1½ repetări.',['cvadricepși','fesieri'],'dumbbell'),
+ E('Îndreptări românești cu gantere','Femurali · fesieri',3,'10–15',120,'Împinge șoldurile înapoi, genunchi ușor flexați, ganterele aproape de coapse.','Oprește coborârea când simți întinderea femuralilor fără să rotunjești spatele.','Hip hinge fără greutate.','Unilateral asistat sau coborâre 4 sec.',['femurali','fesieri'],'dumbbell'),
+ E('Ring face pull','Deltoid posterior · spate superior',2,'12–15',60,'Înclină corpul ușor pe spate și trage inelele spre frunte, coatele deschise.','Mișcare controlată, fără arcuirea lombară.','Band pull-apart ținut în mâini.','Unghi mai orizontal sau pauză la final.',['umeri','spate']),
+ E('Ab wheel din genunchi','Core',2,'6–10',75,'Rulează înainte doar cât poți păstra bazinul în retroversie și lombarul controlat.','Expiră la revenire; nu lăsa abdomenul să cadă.','Plank pe antebrațe sau rollout cu amplitudine scurtă.','Crește gradual amplitudinea, nu viteza.',['core'])
 ];
-const cooldown=[['Mers lent + respirație','2 min'],['Mobilitate toracică (rotații controlate)','1 min'],['Stretching flexori șold','1 min / parte'],['Stretching piept și biceps','45 sec / parte'],['Stretching dorsal (poziția copilului)','1 min'],['Respirație lentă, relaxare','1 min']];
-let day=Number(localStorage.getItem('cali_day')||0), restSeconds=60, remaining=60, interval=null, paused=false;
-const key=d=>'cali_v8_day_'+d, historyKey='cali_v8_history';
-function readDay(d){try{return JSON.parse(localStorage.getItem(key(d))||'{}')}catch{return {}}}
-function saveDay(d,o){localStorage.setItem(key(d),JSON.stringify(o))}
-function getStates(d){let s=readDay(d);return s.states||{}}
-function totalSets(d){return workouts[d].ex.reduce((n,e)=>n+Number(e[2].match(/^(\d+)/)[1]),0)}
-function markedCount(d){return Object.values(getStates(d)).filter(x=>x==='good'||x==='bad').length}
-function doneCount(d){return Object.values(getStates(d)).filter(x=>x==='good').length}
-function pct(d){return Math.round(doneCount(d)/totalSets(d)*100)}
-function score(d){return (doneCount(d)/totalSets(d)*10).toFixed(1)}
-function beep(freq=700,duration=.12){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const c=new C(),o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,c.currentTime);g.gain.exponentialRampToValueAtTime(.15,c.currentTime+.015);g.gain.exponentialRampToValueAtTime(.0001,c.currentTime+duration);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+duration);o.onended=()=>c.close()}catch(e){}}
-function startTimer(){clearInterval(interval);remaining=restSeconds;paused=false;renderTimer();beep(520,.1);document.getElementById('timerStatus').textContent='Pauză începută automat';interval=setInterval(()=>{if(paused)return;remaining--;renderTimer();if(remaining<=0){clearInterval(interval);interval=null;beep(900,.18);setTimeout(()=>beep(1100,.18),180);document.getElementById('timerStatus').textContent='Pauză încheiată — continuă seria următoare';if(navigator.vibrate)navigator.vibrate([180,80,180])}},1000)}
-function renderTimer(){document.getElementById('clock').textContent=`${String(Math.floor(remaining/60)).padStart(2,'0')}:${String(remaining%60).padStart(2,'0')}`;document.getElementById('timerBar').style.width=((restSeconds-remaining)/restSeconds*100)+'%'}
-document.querySelectorAll('[data-rest]').forEach(b=>b.onclick=()=>{restSeconds=Number(b.dataset.rest);remaining=restSeconds;document.querySelectorAll('[data-rest]').forEach(x=>x.classList.toggle('selected',x===b));renderTimer()});
-document.getElementById('pauseTimer').onclick=()=>{paused=!paused;document.getElementById('pauseTimer').textContent=paused?'CONTINUĂ':'PAUZĂ'};document.getElementById('resetTimer').onclick=()=>{clearInterval(interval);interval=null;paused=false;remaining=restSeconds;renderTimer();document.getElementById('timerStatus').textContent='Cronometru resetat'};
-function markSet(ex,set,status){let data=readDay(day);data.notes=document.getElementById('notes').value;data.states=data.states||{};const id=ex+'_'+set;data.states[id]=data.states[id]===status?null:status;saveDay(day,data);render();if(data.states[id])startTimer()}
-function renderDays(){let el=document.getElementById('days');el.innerHTML='';workouts.forEach((w,i)=>{let b=document.createElement('button');b.textContent='Z'+(i+1);b.className=(i===day?'active ':'')+(readDay(i).finished?'done':'');b.onclick=()=>{day=i;localStorage.setItem('cali_day',day);render()};el.appendChild(b)})}
-function render(){renderDays();const w=workouts[day],states=getStates(day),total=totalSets(day),marked=markedCount(day),done=doneCount(day),p=pct(day);document.getElementById('dayCount').textContent=`ZIUA ${day+1} / 14`;document.getElementById('workoutTitle').textContent=w.title;document.getElementById('workoutFocus').textContent=w.focus;document.getElementById('exCount').textContent=w.ex.length;document.getElementById('setCount').textContent=`${marked}/${total}`;document.getElementById('percent').textContent=p+'%';document.getElementById('workoutBar').style.width=p+'%';document.getElementById('score').textContent=marked?score(day):'—';document.getElementById('scoreText').textContent=marked?`${done} serii reușite din ${total} planificate • ${p}%`:'Nota apare după marcarea seriilor.';document.getElementById('scoreBar').style.width=p+'%';document.getElementById('notes').value=readDay(day).notes||'';document.getElementById('saveMsg').textContent=readDay(day).finished?'Antrenament salvat. Poți actualiza marcajele și salva din nou.':'';
-let list=document.getElementById('exerciseList');list.innerHTML='';w.ex.forEach((e,i)=>{let sets=Number(e[2].match(/^(\d+)/)[1]),rep=e[2].replace(/^\d+\s×\s*/,''),box=document.createElement('div');box.className='exercise';let buttons='';for(let s=1;s<=sets;s++){let state=states[i+'_'+s];buttons+=`<button class="set ${state==='good'?'good':state==='bad'?'bad':''}" data-ex="${i}" data-set="${s}" data-state="good">✓ SERIA ${s}<small>TERMINATĂ</small></button><button class="set ${state==='bad'?'bad':''}" data-ex="${i}" data-set="${s}" data-state="bad">✕<small>NEFINALIZATĂ</small></button>`}box.innerHTML=`<div class="exercisehead"><span class="num">${i+1}</span><div><h3>${e[0]}</h3><div class="muscle">${e[1]} • ${e[2]}</div></div></div><div class="desc">${e[3]}</div><div class="cue">Tehnică: mișcare controlată, amplitudine fără durere și oprire înainte ca forma să se degradeze. Pauză recomandată: maximum 60 secunde în aplicație.</div><div class="setrow">${buttons}</div>`;list.appendChild(box)});
-list.querySelectorAll('button[data-ex]').forEach(b=>b.onclick=()=>markSet(Number(b.dataset.ex),Number(b.dataset.set),b.dataset.state));let cd=document.getElementById('cooldown');cd.innerHTML=cooldown.map(x=>`<div class="recoveryitem"><span>${x[0]}</span><b class="tagtime">${x[1]}</b></div>`).join('');renderHistory()}
-document.getElementById('notes').addEventListener('input',e=>{let d=readDay(day);d.notes=e.target.value;saveDay(day,d)});
-document.getElementById('finish').onclick=()=>{let d=readDay(day);d.notes=document.getElementById('notes').value;d.finished=true;d.score=score(day);d.done=doneCount(day);d.total=totalSets(day);d.date=new Date().toLocaleDateString('ro-RO');saveDay(day,d);let h=JSON.parse(localStorage.getItem(historyKey)||'[]').filter(x=>x.day!==day);h.push({day,dayName:workouts[day].title,date:d.date,score:d.score,done:d.done,total:d.total});localStorage.setItem(historyKey,JSON.stringify(h));document.getElementById('saveMsg').textContent=`Salvat: nota CALI ${d.score}/10 • ${d.done}/${d.total} serii finalizate.`;renderDays();renderHistory()};
-function renderHistory(){let h=[];try{h=JSON.parse(localStorage.getItem(historyKey)||'[]')}catch{};document.getElementById('history').innerHTML=h.sort((a,b)=>b.day-a.day).map(x=>`<div class="history"><span>${x.date} · Ziua ${x.day+1}</span><b>${x.score}/10 · ${x.done}/${x.total}</b></div>`).join('')||'<div class="muted">Nu există antrenamente salvate încă.</div>';let avg=h.length?(h.reduce((a,x)=>a+Number(x.score),0)/h.length).toFixed(1):'—';document.getElementById('overall').textContent=`Media sesiunilor salvate: ${avg}/10 · ${h.length} antrenamente`}
-function safeHistory(){try{const h=JSON.parse(localStorage.getItem(historyKey)||'[]');return Array.isArray(h)?h:[]}catch{return []}}
-function writeHistory(h){localStorage.setItem(historyKey,JSON.stringify(h))}
-function resetFeedback(message){const el=document.getElementById('resetMsg');if(el)el.textContent=message}
-document.getElementById('resetDay').onclick=()=>{
- const title=`Ziua ${day+1}`;
- if(!confirm(`Resetezi ${title}? Vor fi șterse seriile bifate, nota și observațiile acestei zile.`))return;
- localStorage.removeItem(key(day));
- writeHistory(safeHistory().filter(x=>Number(x.day)!==day));
- render();renderHistory();resetFeedback(`${title} a fost resetată. Celelalte zile au rămas neschimbate.`);
-};
-document.getElementById('resetProgram').onclick=()=>{
- if(!confirm('Resetezi întregul program CALI? Vor fi șterse progresul, notele, observațiile și istoricul tuturor celor 14 zile. Acțiunea nu poate fi anulată.'))return;
- for(let i=0;i<workouts.length;i++)localStorage.removeItem(key(i));
- localStorage.removeItem(historyKey);
- day=0;localStorage.setItem('cali_day','0');
- clearInterval(interval);interval=null;paused=false;remaining=restSeconds;renderTimer();
- document.getElementById('timerStatus').textContent='Program resetat';
- render();renderHistory();resetFeedback('Programul de 14 zile a fost resetat complet.');
-};
-document.getElementById('resetHistory').onclick=()=>{
- if(!confirm('Ștergi istoricul și statisticile? Seriile bifate și observațiile zilelor vor fi păstrate.'))return;
- localStorage.removeItem(historyKey);
- for(let i=0;i<workouts.length;i++){
-  const d=readDay(i);
-  if(d.finished){delete d.finished;delete d.score;delete d.done;delete d.total;delete d.date;saveDay(i,d)}
- }
- render();renderHistory();resetFeedback('Istoricul și statisticile au fost șterse. Progresul seriilor a fost păstrat.');
-};
-document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('active',x===b));document.getElementById('progressPanel').classList.toggle('hidden',b.dataset.tab!=='progress');document.getElementById('recoveryPanel').classList.toggle('hidden',b.dataset.tab!=='recovery');document.querySelector('.hero').classList.toggle('hidden',b.dataset.tab!=='program');document.querySelectorAll('main > .card:not(#progressPanel):not(#recoveryPanel)').forEach(x=>x.classList.toggle('hidden',b.dataset.tab!=='program'));if(b.dataset.tab==='progress')document.getElementById('progressPanel').classList.remove('hidden');if(b.dataset.tab==='recovery')document.getElementById('recoveryPanel').classList.remove('hidden')});
-render();renderTimer();if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-</script></body></html>
+const B=[
+ E('Chin-up','Spate · biceps',3,'4–6',120,'Priză supinată, palmele spre tine. Trage fără impuls și coboară complet controlat.','Cu maximul actual de 10 tracțiuni, păstrează seturile submaximale; nu testa eșecul.','Chin-up cu sprijin ușor al picioarelor.','Pauză de 1 sec. sus sau coborâre lentă.',['spate','biceps']),
+ E('Dips la paralele','Piept · triceps',3,'5–8',120,'Coboară doar până la amplitudinea confortabilă, apoi împinge fără să ridici umerii spre urechi.','Nu forța adâncimea. Oprește dacă apare disconfort anterior de umăr.','Dips cu sprijin ușor al picioarelor sau flotări la paralele.','Tempo 3 sec. la coborâre.',['piept','triceps','umeri']),
+ E('Goblet squat cu tempo','Cvadricepși · fesieri',3,'10–15',90,'Ține o ganteră la piept. Coboară în 3 secunde și păstrează trunchiul stabil.','Cu 10 kg, folosește amplitudine completă și control; nu transforma seria în cardio.','Genuflexiune fără greutate.','Pauză 2 sec. jos sau variantă 1½ rep.',['cvadricepși','fesieri'],'dumbbell'),
+ E('Ring hamstring curl','Femurali · fesieri',3,'8–12',90,'Culcat pe spate, călcâiele în inele. Ridică bazinul și flexează genunchii fără să pierzi poziția.','Începe cu amplitudine scurtă dacă nu poți păstra bazinul ridicat.','Glute bridge cu călcâiele pe sol.','Extensie mai lungă a genunchilor sau pauză la flexie.',['femurali','fesieri']),
+ E('Ridicări laterale cu gantere','Deltoid lateral',2,'12–20',60,'Ridică brațele în plan scapular până aproape de nivelul umerilor.','Greutăți mici, fără balans și fără ridicarea umerilor.','Ridicări fără greutate, cu amplitudine controlată.','Tempo 3 sec. la coborâre.',['umeri'],'dumbbell'),
+ E('Ridicări pe vârfuri pe un picior','Gambe',3,'12–20 / picior',60,'Sprijin ușor cu o mână, urcă maxim pe vârf și coboară lent.','Pauză 1–2 sec. sus și amplitudine controlată.','Ridicări pe ambele picioare.','Ține o ganteră de 10 kg.',['gambe'],'dumbbell')
+];
+const C=[
+ E('Ring row','Spate · biceps',3,'8–12',90,'Corpul rigid, trage sternul spre inele și coboară până la extensia controlată a brațelor.','Ajustează unghiul corpului pentru a păstra 1–3 RIR.','Mai vertical, cu genunchii îndoiți.','Picioare mai avansate sau pauză 1 sec. sus.',['spate','biceps']),
+ E('Flotări deficit la paralele','Piept · triceps',3,'8–12',90,'Folosește paralele pentru amplitudine suplimentară doar dacă umărul rămâne confortabil.','Coboară controlat, fără să relaxezi umărul în partea de jos.','Flotări normale la paralele.','Tempo 3 sec. sau picioare ușor ridicate.',['piept','triceps','umeri']),
+ E('Reverse lunge cu gantere','Cvadricepși · fesieri',3,'8–12 / picior',90,'Pas înapoi, coboară vertical și împinge prin piciorul din față.','Bazinul rămâne drept; folosește sprijin dacă echilibrul limitează efortul.','Fandare fără greutăți.','Pauză 1 sec. jos sau tempo 3 sec.',['cvadricepși','fesieri'],'dumbbell'),
+ E('Ramat unilateral cu gantera','Spate',3,'10–15 / braț',75,'Sprijină mâna liberă pe un suport stabil. Trage cotul spre șold, fără rotația trunchiului.','Nu smuci gantera; păstrează trunchiul fix.','Ring row mai vertical.','Pauză 2 sec. sus și coborâre lentă.',['spate'],'dumbbell'),
+ E('Flexii biceps cu gantere','Biceps',2,'10–15',60,'Coatele lângă trunchi, supinează palma și coboară complet controlat.','Nu balansa trunchiul.','Flexii cu bandă ținută sub tălpi.','Coborâre 3 sec.',['biceps'],'dumbbell'),
+ E('Hanging knee raise','Abdomen',2,'8–12',60,'Ridică genunchii fără balans și rulează ușor bazinul spre coaste.','Dacă apare balans, începe cu ridicări de genunchi din sprijin.','Reverse crunch pe sol.','Pauză 1 sec. sus sau ridicare cu picioarele mai întinse.',['core'])
+];
+const D=[
+ E('Tracțiuni priză neutră','Spate · biceps',2,'5–8',120,'Folosește mânerele paralele ale barei, dacă sunt disponibile. Trage controlat.','Nu forța repetările; păstrează 1–3 RIR.','Ring row cu unghi dificil.','Pauză 1 sec. sus.',['spate','biceps']),
+ E('Pike push-up','Umeri · triceps',3,'6–10',120,'Șoldurile sus, coboară capul ușor înaintea palmelor și împinge podeaua.','Menține controlul scapulelor și evită să prăbușești capul.','Pike push-up cu mâinile pe suport înalt.','Picioarele ridicate pe suport stabil sau amplitudine crescută.',['umeri','triceps']),
+ E('Split squat cu gantere','Cvadricepși · fesieri',3,'10–12 / picior',90,'Poziție stabilă, coboară controlat și menține presiunea pe tot piciorul din față.','Genunchiul urmărește vârful piciorului.','Split squat fără greutăți.','Tempo 3 sec. sau 1½ repetări.',['cvadricepși','fesieri'],'dumbbell'),
+ E('Glute bridge cu ganteră','Fesieri · femurali',3,'12–15',75,'Ganteră pe bazin, ridică șoldurile și contractă fesierii fără hiperextensie lombară.','Pauză 2 sec. sus.','Glute bridge fără greutate.','Unilateral, dacă bazinul rămâne stabil.',['fesieri','femurali'],'dumbbell'),
+ E('Band pull-apart','Deltoid posterior · spate superior',2,'15–20',60,'Ține banda în mâini la nivelul pieptului și depărtează palmele. Nu o ancora.','Umerii jos, coastele controlate.','Mișcare fără bandă, amplitudine mai mică.','Bandă mai tensionată sau pauză 2 sec.',['umeri','spate'],'band'),
+ E('Dumbbell floor press','Piept · triceps',2,'10–15',75,'Culcat pe podea, coboară până când brațele ating ușor solul și împinge controlat.','Încheieturile deasupra coatelor; nu arcui lombarul.','Flotări la paralele.','Tempo 3 sec. la coborâre.',['piept','triceps'],'dumbbell'),
+ E('Ridicări pe vârfuri cu gantere','Gambe',2,'12–20',60,'Ține ganterele pe lângă corp. Urcă pe vârfuri, menține 1–2 secunde și coboară controlat.','Folosește amplitudine completă și nu ricoșa din partea de jos.','Ridicări pe vârfuri fără greutate.','Execută unilateral, cu sprijin pentru echilibru.',['gambe'],'dumbbell')
+];
+const templates=[A,B,C,D];
+const warmups=[
+ [['Mobilizare încheieturi și coate','30–45 sec.'],['Scapular pull-ups','2 × 6 repetări'],['Flotări ușoare la inele înalte','1 × 8'],['Genuflexiuni fără greutate + hip hinge','1 × 10 fiecare'],['Serii de acomodare la tracțiuni și split squat','1 serie ușoară']],
+ [['Rotații externe cu bandă ținută în mâini','1 × 12'],['Scapular push-ups','1 × 10'],['Mobilitate glezne și șold','45 sec.'],['Split squat fără greutate','1 × 8 / picior'],['Serii de acomodare la chin-up și dips','1 serie ușoară']],
+ [['Mobilizare încheieturi și umeri','45 sec.'],['Ring row ușor','1 × 10'],['Flotări ușoare','1 × 8'],['Fandări inverse fără greutate','1 × 6 / picior'],['Hip hinge și rotații toracice','1 × 8']],
+ [['Mobilitate toracică','45 sec.'],['Scapular pull-ups','1 × 8'],['Pike lean ușor','2 × 15 sec.'],['Genuflexiuni și pod fesier','1 × 10 fiecare'],['Serii de acomodare la tracțiuni și pike push-up','1 serie ușoară']]
+];
+const cooldowns=[
+ [['Respirație lentă și mers ușor','1–2 min'],['Stretching dorsal cu sprijin','30–40 sec.'],['Stretching flexori șold','30 sec. / parte'],['Stretching femurali','30 sec. / parte'],['Deschidere toracică și piept','30 sec.']],
+ [['Mers ușor + respirație','1–2 min'],['Stretching cvadriceps','30 sec. / parte'],['Stretching fesieri','30 sec. / parte'],['Stretching piept la perete','30 sec.'],['Mobilitate glezne','30 sec. / parte']],
+ [['Respirație și relaxare','1 min'],['Stretching dorsal','30 sec.'],['Stretching flexori șold','30 sec. / parte'],['Stretching biceps și antebraț','30 sec. / parte'],['Poziția copilului','45 sec.']],
+ [['Mers lent','1–2 min'],['Stretching umeri și triceps','30 sec. / parte'],['Stretching cvadriceps','30 sec. / parte'],['Stretching fesieri','30 sec. / parte'],['Respirație diafragmatică','1 min']]
+];
+const workouts=(()=>{
+const variants=[
+  [{0:'Tracțiuni priză neutră',1:'Flotări la inele cu picioarele ușor ridicate',2:'Bulgarian split squat 1½ rep',3:'RDL cu tempo 3 sec.',4:'Band pull-apart',5:'Hollow body hold'},
+   {0:'Tracțiuni pronate cu pauză sus',1:'Flotări la paralele cu tempo 3 sec.',2:'Bulgarian split squat cu pauză jos',3:'RDL unilateral asistat',4:'Ring face pull cu pauză',5:'Ab wheel cu pauză la extensie'}],
+  [{0:'Chin-up cu pauză sus',1:'Dips la paralele cu tempo 3 sec.',2:'Goblet squat 1½ rep',3:'Ring hamstring curl cu excentric lent',4:'Ridicări laterale cu pauză',5:'Ridicări pe vârfuri cu pauză sus'},
+   {0:'Chin-up strict',1:'Dips la paralele cu pauză jos',2:'Goblet squat cu pauză 2 sec.',3:'Glute bridge cu pauză 3 sec.',4:'Ridicări laterale cu tempo 3 sec.',5:'Ridicări pe vârfuri cu ganteră și pauză'}],
+  [{0:'Ring row priză supinată',1:'Flotări la paralele cu tempo',2:'Reverse lunge cu tempo 3 sec.',3:'Ramat unilateral cu pauză sus',4:'Hammer curl cu gantere',5:'Reverse crunch cu pauză'},
+   {0:'Ring row cu picioarele avansate',1:'Flotări la inele',2:'Reverse lunge cu gantere și pauză jos',3:'Ramat unilateral excentric lent',4:'Flexii biceps 1½ rep',5:'Hanging knee raise cu tempo controlat'}],
+  [{0:'Tracțiuni neutre cu coborâre lentă',1:'Pike push-up cu pauză jos',2:'Front-foot elevated split squat',3:'Glute bridge cu pauză 3 sec.',4:'Band pull-apart cu pauză',5:'Floor press cu tempo'},
+   {0:'Chin-up',1:'Pike push-up cu amplitudine controlată',2:'Reverse lunge cu gantere',3:'RDL cu gantere și tempo',4:'Band pull-apart cu pauză',5:'Dumbbell floor press'}]
+ ];
+ const names=['A · TRACȚIUNE + ÎMPINS','B · DIPS + PICIOARE','C · RAMAT + UNILATERAL','D · FORȚĂ + STABILITATE'];
+ const focuses=['Accent pe tracțiune verticală, împins la inele și lanț posterior.','Accent pe împins, genuflexiune și flexia genunchiului pentru femurali.','Accent pe tracțiune orizontală, împins cu amplitudine controlată și unilateral.','Accent pe umeri, picioare și stabilitate scapulară.'];
+ return Array.from({length:14},(_,i)=>{
+  const t=i%4,cycle=Math.floor(i/4)+1;
+  const ex=templates[t].map((e,j)=>({...e}));
+  if(cycle>=2){const map=variants[t][Math.min(cycle-2,1)];ex.forEach((e,j)=>{if(map[j]!==undefined)e.name=map[j]})}
+  return {title:`SESIUNEA ${i+1} · ${names[t]}`,focus:focuses[t],cycle,ex,warm:warmups[t],cool:cooldowns[t]};
+ });
+})();
+function dayKey(d){return DB.day+d}
+function dayData(d){return read(dayKey(d),{})}
+function saveDay(d,x){write(dayKey(d),x)}
+function setsTotal(d){return workouts[d].ex.reduce((n,e)=>n+e.sets,0)}
+function counts(d){const s=dayData(d).states||{};let done=0,skip=0;Object.values(s).forEach(v=>{if(v==='done')done++;if(v==='skip')skip++});return {done,skip,total:setsTotal(d),marked:done+skip}}
+function currentScore(d){const c=counts(d);return c.total?Math.round(c.done/c.total*100):0}
+function renderDays(){const el=$('days');el.innerHTML='';workouts.forEach((w,i)=>{const b=document.createElement('button');b.textContent='S'+(i+1);b.className=(i===current?'active ':'')+(dayData(i).finished?'done':'');b.onclick=()=>{current=i;localStorage.setItem('cali_v10_current',String(i));render();};el.appendChild(b)});$('dayCount').textContent=`SESIUNEA ${current+1}/14`;const c=counts(current);$('dayProgress').style.width=(c.done/c.total*100)+'%';$('cycleHint').textContent=`Ciclul ${workouts[current].cycle} · ${workouts[current].cycle===1?'bază și calibrare':workouts[current].cycle===2?'consolidare tehnică':workouts[current].cycle===3?'progresie controlată':'consolidare și evaluare'}`;}
+function renderWarmup(){const w=workouts[current];$('warmup').innerHTML=w.warm.map(x=>`<div class="warmitem"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');}
+function renderCooldown(){const w=workouts[current];$('cooldownList').innerHTML=w.cool.map(x=>`<div class="historyrow"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');}
+function renderExercises(){const w=workouts[current],data=dayData(current),states=data.states||{},fields=data.fields||{};const list=$('exerciseList');list.innerHTML='';
+ w.ex.forEach((e,i)=>{const card=document.createElement('article');card.className='exercise';let sets='';for(let s=1;s<=e.sets;s++){const st=states[i+'_'+s]||'';sets+=`<button class="setbtn ${st}" data-ex="${i}" data-set="${s}" data-state="${st==='done'?'skip':'done'}">${st==='done'?'✓ SERIA':'SERIA'} ${s}<br><span>${st==='done'?'COMPLETATĂ':st==='skip'?'OMISĂ':'DE BIFAT'}</span></button>`}
+ const f=fields[i]||{};card.innerHTML=`<div class="exhead"><span class="exnum">${i+1}</span><div style="flex:1;min-width:0"><h3>${e.name}</h3><div class="exmuscle">${e.muscle}</div><div class="exmeta"><span>${e.sets} serii</span><span>${e.reps} repetări</span><span>Pauză ${e.rest}s</span><span>${e.kind==='dumbbell'?'Gantere':e.kind==='band'?'Bandă fără ancorare':e.kind==='bodyweight'?'Greutate corporală':'Inele'}</span></div></div></div>
+ <p class="exdesc">${e.desc}</p><div class="cue"><b>Execuție:</b> ${e.cue}${e.name.includes('1½ rep')?' Repetare 1½: coboară complet, urcă la jumătate, revino jos, apoi urcă complet.':''}${e.name.includes('tempo 3 sec')?' Coboară în aproximativ 3 secunde, fără să pierzi controlul.':''}${e.name.includes('pauză')?' Adaugă o pauză de 1–2 secunde în poziția indicată de exercițiu.':''}${e.name.includes('coborâre lentă')?' Controlează faza de coborâre aproximativ 3 secunde.':''}</div><div class="alt"><b>Regresie:</b> ${e.easier}<br><b>Progresie:</b> ${e.harder}</div>
+ <div class="exfields"><div class="field"><label>Greutate folosită (kg, total)</label><input type="number" min="0" step=".5" placeholder="BW / —" data-field="load" data-ex="${i}" value="${f.load??''}"></div><div class="field"><label>Repetări realizate / serie</label><input type="text" placeholder="${e.reps}" data-field="actual" data-ex="${i}" value="${f.actual??''}"></div></div>
+ <div class="sets">${sets}</div>`;
+ list.appendChild(card);
+ });
+ list.querySelectorAll('button[data-ex]').forEach(b=>b.onclick=()=>markSet(+b.dataset.ex,+b.dataset.set,b.dataset.state));
+ list.querySelectorAll('input[data-field]').forEach(inp=>inp.onchange=()=>{let d=dayData(current);d.fields=d.fields||{};d.fields[inp.dataset.ex]=d.fields[inp.dataset.ex]||{};d.fields[inp.dataset.ex][inp.dataset.field]=inp.value;saveDay(current,d)});
+}
+function render(){
+ const w=workouts[current],c=counts(current),p=currentScore(current),d=dayData(current);
+ renderDays();$('workoutTitle').textContent=w.title;$('workoutFocus').textContent=w.focus;$('duration').textContent='45–65 MIN';$('exCount').textContent=w.ex.length;$('setCount').textContent=`${c.marked}/${c.total}`;$('percent').textContent=p+'%';$('workoutBar').style.width=(c.done/c.total*100)+'%';
+ $('sessionScore').textContent=c.marked?`${(c.done/c.total*10).toFixed(1)}/10`:'—';$('durationMin').value=d.duration||55;$('rpe').value=d.rpe||6;$('energy').value=d.energy||3;$('sleep').value=d.sleep||'';$('sessionNotes').value=d.notes||'';$('saveMsg').textContent=d.finished?'Evaluare salvată. Poți actualiza datele și salva din nou.':'';
+ renderWarmup();renderExercises();renderCooldown();renderCalories();
+}
+function renderCalories(){
+ const mins=Math.max(0,Number($('durationMin').value)||0),rpe=Number($('rpe').value)||6,kg=Number(profile.weight)||76;
+ const met=3.4+Math.max(0,Math.min(6,rpe-4))*.38;
+ const kcal=met*3.5*kg/200*mins,lo=Math.round(kcal*.8),hi=Math.round(kcal*1.2);
+ $('calorieEstimate').textContent=mins?`${lo}–${hi}`:'—';
+ $('calorieMethod').textContent=`Estimare brută prin echivalent MET (~${met.toFixed(1)} MET), pentru ${kg} kg și ${mins} min. Marja este largă; nu folosi cifra ca țintă alimentară exactă.`;
+}
+['durationMin','rpe','energy','sleep','sessionNotes'].forEach(id=>$(id).addEventListener('input',()=>{
+ renderCalories();
+ const d=dayData(current);
+ if(id==='durationMin')d.duration=Number($(id).value)||55;
+ if(id==='rpe')d.rpe=Number($(id).value)||6;
+ if(id==='energy')d.energy=Number($(id).value)||3;
+ if(id==='sleep')d.sleep=$(id).value;
+ if(id==='sessionNotes')d.notes=$(id).value;
+ saveDay(current,d);
+}));
+function getAudio(){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;if(!audioCtx)audioCtx=new C();if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{});return audioCtx}
+function tone(freq,duration,delay=0){const c=getAudio();if(!c)return;const o=c.createOscillator(),g=c.createGain();o.type='triangle';o.frequency.value=freq;g.gain.setValueAtTime(.0001,c.currentTime+delay);g.gain.exponentialRampToValueAtTime(.48,c.currentTime+delay+.025);g.gain.setTargetAtTime(.0001,c.currentTime+delay+duration-.05,.035);o.connect(g);g.connect(c.destination);o.start(c.currentTime+delay);o.stop(c.currentTime+delay+duration)}
+function alarm(){tone(784,.34,0);tone(988,.34,.28);tone(1318,.55,.56);if(navigator.vibrate)navigator.vibrate([250,100,250,100,450]);}
+function testSound(){getAudio();alarm();$('timerStatus').textContent='Test sunet: dacă nu îl auzi, verifică volumul și modul silențios al telefonului.'}
+function renderTimer(){$('clock').textContent=`${String(Math.floor(remaining/60)).padStart(2,'0')}:${String(remaining%60).padStart(2,'0')}`;$('timerBar').style.width=((rest-remaining)/rest*100)+'%'}
+function startTimer(seconds){getAudio();clearInterval(timer);rest=seconds||rest;remaining=rest;paused=false;$('pauseTimer').textContent='PAUZĂ';renderTimer();$('timerStatus').textContent='Pauză în desfășurare';timer=setInterval(()=>{if(paused)return;remaining--;renderTimer();if(remaining<=0){clearInterval(timer);timer=null;alarm();$('timerStatus').textContent='PAUZĂ ÎNCHEIATĂ · CONTINUĂ';}},1000)}
+function markSet(ex,set,state){const d=dayData(current);d.states=d.states||{};const id=ex+'_'+set;if(d.states[id]===state)delete d.states[id];else d.states[id]=state;saveDay(current,d);render();if(state==='done')startTimer(workouts[current].ex[ex].rest)}
+document.querySelectorAll('[data-rest]').forEach(b=>b.onclick=()=>{rest=+b.dataset.rest;remaining=rest;document.querySelectorAll('[data-rest]').forEach(x=>x.classList.toggle('selected',x===b));renderTimer()});
+$('pauseTimer').onclick=()=>{paused=!paused;$('pauseTimer').textContent=paused?'CONTINUĂ':'PAUZĂ';if(!paused)getAudio()};
+$('resetTimer').onclick=()=>{clearInterval(timer);timer=null;paused=false;remaining=rest;renderTimer();$('timerStatus').textContent='Cronometru resetat'};
+$('testSound').onclick=testSound;
+function saveEvaluation(){let d=dayData(current),c=counts(current);d.duration=Number($('durationMin').value)||55;d.rpe=Number($('rpe').value)||6;d.energy=Number($('energy').value)||3;d.sleep=$('sleep').value;d.notes=$('sessionNotes').value;d.score=(c.done/c.total*10).toFixed(1);d.done=c.done;d.total=c.total;d.finished=true;d.date=new Date().toISOString();const met=3.4+Math.max(0,Math.min(6,d.rpe-4))*.38;d.kcal=Math.round(met*3.5*(Number(profile.weight)||76)/200*d.duration);saveDay(current,d);let h=read(DB.history,[]).filter(x=>x.session!==current);h.push({session:current,title:workouts[current].title,date:d.date,score:d.score,done:d.done,total:d.total,kcal:d.kcal,duration:d.duration,rpe:d.rpe});write(DB.history,h);$('saveMsg').textContent=`Salvat: ${d.score}/10 · ${d.done}/${d.total} serii · estimare ${d.kcal} kcal.`;renderDays();renderProgress()}
+$('finish').onclick=saveEvaluation;
+function volumeForWeek(){let v={piept:0,spate:0,umeri:0,biceps:0,triceps:0,cvadricepși:0,femurali:0,fesieri:0,gambe:0,core:0};for(let i=0;i<Math.min(4,workouts.length);i++){workouts[i].ex.forEach(e=>e.groups.forEach(g=>{v[g]=(v[g]||0)+e.sets}))}return v}
+function renderProgress(){const h=read(DB.history,[]).sort((a,b)=>new Date(b.date)-new Date(a.date));$('completedCount').textContent=h.length;$('avgScore').textContent=h.length?(h.reduce((a,x)=>a+Number(x.score||0),0)/h.length).toFixed(1)+'/10':'—';$('avgCalories').textContent=h.length?Math.round(h.reduce((a,x)=>a+Number(x.kcal||0),0)/h.length):'—';$('history').innerHTML=h.map(x=>`<div class="historyrow"><span>${new Date(x.date).toLocaleDateString('ro-RO')} · ${x.title}</span><b>${x.score}/10 · ${x.kcal||'—'} kcal</b></div>`).join('')||'<p class="muted">Nu există sesiuni salvate încă.</p>';$('overall').textContent=`Sesiuni înregistrate: ${h.length}. Datele vechi V9 sunt păstrate separat.`;
+ const v=volumeForWeek(),max=Math.max(...Object.values(v),1);$('volumeBars').innerHTML=Object.entries(v).map(([k,n])=>`<div class="barline"><span>${k}</span><div class="track"><i style="width:${n/max*100}%"></i></div><b>${n}</b></div>`).join('');
+ renderMeasurements();$('legacyInfo').textContent=`Arhiva de progres V9: ${Object.keys(localStorage).filter(k=>k.startsWith('cali_v8_day_')).length} zile cu date locale detectate; acestea nu au fost șterse.`;
+}
+function saveProfile(){profile.weight=Number($('profileWeight').value)||76;profile.height=$('profileHeight').value;profile.age=$('profileAge').value;profile.goal=$('profileGoal').value;write(DB.profile,profile);renderCalories();renderProfile();$('saveProfile').textContent='PROFIL SALVAT';setTimeout(()=>$('saveProfile').textContent='SALVEAZĂ PROFILUL',1600)}
+function renderProfile(){ $('profileWeight').value=profile.weight;$('profileHeight').value=profile.height||'';$('profileAge').value=profile.age||'';$('profileGoal').value=profile.goal||defaultProfile.goal;const p=profile.weight; $('proteinLow').textContent=Math.round(p*1.4)+' g';$('proteinHigh').textContent=Math.round(p*2)+' g';}
+$('saveProfile').onclick=saveProfile;
+$('savePushMax').onclick=()=>{const v=$('pushMax').value;if(v===''||Number(v)<1){$('pushMsg').textContent='Introdu un rezultat valid după test.';return;}write('cali_v10_pushup_max',{value:Number(v),date:new Date().toISOString()});$('pushMsg').textContent=`Test salvat: ${v} flotări stricte.`};
+function saveMeasure(){const x={date:new Date().toISOString(),weight:Number($('measureWeight').value)||null,waist:Number($('measureWaist').value)||null,arm:Number($('measureArm').value)||null,chest:Number($('measureChest').value)||null};if(!x.weight&&!x.waist&&!x.arm&&!x.chest)return;let a=read(DB.measure,[]);a.push(x);write(DB.measure,a);$('measureWeight').value='';$('measureWaist').value='';$('measureArm').value='';$('measureChest').value='';renderMeasurements()}
+$('saveMeasure').onclick=saveMeasure;
+function renderMeasurements(){const a=read(DB.measure,[]).slice().reverse();$('measureHistory').innerHTML=a.map(x=>`<div class="historyrow"><span>${new Date(x.date).toLocaleDateString('ro-RO')} · ${x.weight?x.weight+' kg':''} ${x.waist?'· talie '+x.waist+' cm':''}</span><b>${x.arm?'braț '+x.arm+' cm':''} ${x.chest?'piept '+x.chest+' cm':''}</b></div>`).join('')||'<p class="small">Adaugă prima măsurătoare pentru a începe urmărirea.</p>'}
+$('exportData').onclick=()=>{const out={version:'CALI V10',exportedAt:new Date().toISOString(),profile,history:read(DB.history,[]),measurements:read(DB.measure,[]),days:workouts.map((w,i)=>dayData(i))};const blob=new Blob([JSON.stringify(out,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='CALI-V10-backup.json';a.click();URL.revokeObjectURL(url)};
+$('resetV10').onclick=()=>{if(!confirm('Ștergi progresul CALI V10, istoricul și măsurătorile? Datele V9 vor rămâne intacte.'))return;for(let i=0;i<14;i++)localStorage.removeItem(dayKey(i));[DB.history,DB.measure].forEach(k=>localStorage.removeItem(k));current=0;localStorage.setItem('cali_v10_current','0');render();renderProgress()};
+function setTab(tab){['program','progress','recovery','profile'].forEach(t=>$(t+'View').classList.toggle('hidden',t!==tab));document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='progress')renderProgress();if(tab==='profile')renderProfile();if(tab==='recovery')renderCooldown();window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>setTab(b.dataset.tab));
+renderProfile();render();renderProgress();renderTimer();
+if('serviceWorker'in navigator)window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script>
+</body></html>
